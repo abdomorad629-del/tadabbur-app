@@ -503,6 +503,14 @@ html[lang=en] .ban b::before,html[lang=en] .ban b::after{margin-inline:6px}
  <details><summary>اللغة</summary><div class="hb">
    <ul><li>☰ ثم <b>الخيارات</b>: اختار <b>العربية</b> أو <b>English</b>.</li>
    <li>في وضع English القوايم واسم السورة والجزء ورقم الصفحة وأرقام الآيات كلها بتتحول للإنجليزي. نص الآيات نفسه بس بيفضل بالعربي.</li></ul></div></details>
+ <details><summary>تشخيص الصوت (لو بيقف والشاشة مقفولة)</summary><div class="hb">
+  <p>التطبيق بيسجّل على موبايلك بس أحداث الصوت والشاشة (مفيش حاجة بتتبعت لحد). لو الصوت بيقف:</p>
+  <ul><li>شغّل آية، وقفل الشاشة، واستنى لحد ما يقف (دقيقتين مثلًا).</li>
+  <li>افتح الشاشة، وارجع هنا، ودوس <b>نسخ السجل</b>.</li>
+  <li>الصق السجل في المحادثة وابعتهولي.</li></ul>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0">
+   <button class="tb" id="dgc">نسخ السجل</button><button class="tb" id="dgv">عرض السجل</button><button class="tb" id="dgx">مسح</button></div>
+  <pre id="dgo" hidden style="max-height:220px;overflow:auto;white-space:pre-wrap;word-break:break-all;font:11px/1.5 monospace;direction:ltr;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px;margin:0"></pre></div></details>
  <details><summary>لو حصلت مشكلة</summary><div class="hb">
   <ul><li><b>الصوت وقف:</b> اتأكد من النت، وجرّب قارئ تاني.</li>
    <li><b>الصوت بيقطع:</b> اتأكد من النت، واختار <b>بدون قيود</b> للتطبيق في إعدادات البطارية، أو نزّل الصوت قبلها من <b>التنزيلات</b>.</li>
@@ -924,7 +932,7 @@ audio.addEventListener('playing',()=>{aeR=0;wTk++});
 audio.addEventListener('pause',()=>{wTk++});
 audio.addEventListener('ended',()=>{wTk++});
 function aRetry(){const s=audio.src,t=audio.currentTime||0;
- if(s&&aeR<3&&!(mem&&mem.paused)&&!audio.ended){aeR++;const n=aeR;TW(900*n,()=>{if(audio.src!==s)return;audio.addEventListener('loadedmetadata',()=>{try{if(t>0.3&&!nfE)audio.currentTime=t}catch(e){}},{once:true});audio.src=s;audio.playbackRate=+$('sp').value;audio.play().then(()=>setPP(true)).catch(()=>{})});return true}
+ if(s&&aeR<3&&!(mem&&mem.paused)&&!audio.ended){aeR++;const n=aeR;TW(900*n,()=>{if(audio.src!==s)return;audio.addEventListener('loadedmetadata',()=>{try{if(t>0.3)audio.currentTime=t}catch(e){}},{once:true});audio.src=s;audio.playbackRate=+$('sp').value;audio.play().then(()=>setPP(true)).catch(()=>{})});return true}
  return false}
 audio.onerror=()=>{if(aRetry())return;aeR=0;setPP(false);$('pos').textContent='الصوت مش شغال، اتأكد من النت'};
 /* لو الصوت علّق في التحميل أكتر من ٨ ثواني: أعد تحميل نفس الآية من نفس المكان */
@@ -1505,6 +1513,30 @@ init();
  document.addEventListener('mousedown',e=>{const s=pick(e);if(s&&!s.disabled)e.preventDefault()},true);
  document.addEventListener('click',e=>{const s=pick(e);if(!s||s.disabled)return;e.preventDefault();e.stopPropagation();open(s)},true);
 })();
+
+/* تشخيص الصوت: بيسجّل أحداث الصوت والشاشة على الموبايل عشان نعرف ليه بيقف والشاشة مقفولة */
+const DG=(()=>{const K='tdb_dg',MAX=240;let a=[],dirty=false,hbN=0;try{a=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){a=[]}
+ const pad=n=>String(n).padStart(2,'0');
+ const tm=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())};
+ const st=()=>{try{return 'ct='+(audio.currentTime||0).toFixed(1)+' p='+(audio.paused?1:0)+' rs='+audio.readyState+' ns='+audio.networkState+(audio.error?' err='+audio.error.code:'')+' '+(document.hidden?'HIDDEN':'visible')+' net='+(navigator.onLine?1:0)}catch(e){return ''}};
+ const flush=()=>{if(!dirty)return;dirty=false;try{localStorage.setItem(K,JSON.stringify(a.slice(-MAX)))}catch(e){}};
+ const log=(tag,extra)=>{a.push(tm()+' '+tag+' | '+st()+(extra?' | '+extra:''));if(a.length>MAX)a.splice(0,a.length-MAX);dirty=true;if(tag!=='hb'||++hbN%4===0)flush()};
+ const text=()=>a.slice(-120).join('\n');
+ ['play','playing','pause','waiting','stalled','error','ended','emptied','abort'].forEach(ev=>audio.addEventListener(ev,()=>log(ev,ev==='error'&&audio.error?('msg='+(audio.error.message||'')):'')));
+ document.addEventListener('visibilitychange',()=>log('visibility'));
+ document.addEventListener('freeze',()=>log('PAGE-FROZEN'));document.addEventListener('resume',()=>log('PAGE-RESUMED'));
+ window.addEventListener('pagehide',()=>{log('pagehide');flush()});window.addEventListener('pageshow',()=>log('pageshow'));
+ window.addEventListener('online',()=>log('net-online'));window.addEventListener('offline',()=>log('net-offline'));
+ (function hb(){TW(5000,()=>{try{if(!audio.paused||nmP)log('hb')}catch(e){}hb()})})();
+ let env='';try{const ua=navigator.userAgent,m1=ua.match(/Android ([\d.]+)/),m2=ua.match(/Chrome\/([\d.]+)/),b=window.AndroidMedia;
+  env='android='+(m1?m1[1]:'?')+' webview='+(m2?m2[1]:'?')+' app='+(b?'yes':'no')+(b&&b.batteryOk?' batteryOK='+b.batteryOk():'')+(b&&b.notifOk?' notifOK='+b.notifOk():'')+' reader='+$('rec').value}catch(e){}
+ log('SESSION-START',env);
+ return{log,text,clear(){a=[];dirty=true;flush()}}})();
+$('dgv').onclick=()=>{const o=$('dgo');o.textContent=DG.text()||'السجل فاضي';o.hidden=false;o.scrollTop=o.scrollHeight};
+$('dgx').onclick=()=>{DG.clear();$('dgo').hidden=true;toast('اتمسح السجل')};
+$('dgc').onclick=async()=>{const t=DG.text()||'السجل فاضي';let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+ if(!ok){try{const x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();ok=document.execCommand('copy');x.remove()}catch(e){}}
+ toast(ok?'اتنسخ السجل. الصقه في المحادثة':'مقدرتش أنسخ. دوس عرض السجل وانسخه بإيدك')};
 </script>
 </body>
 </html>
