@@ -1,14 +1,33 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
 android {
-    namespace 'app.tadabbur'
+    namespace 'com.tadabbur.app'
     compileSdk 34
     defaultConfig {
-        applicationId 'app.tadabbur'
+        applicationId "com.tadabbur.app"
         minSdk 21
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        versionCode 5
+        versionName "3.2"
     }
-    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
-    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    // مفتاح توقيع ثابت: كل نسخة جديدة تتثبّت فوق القديمة من غير ما تتمسح البيانات
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = '17' }
+}
+dependencies {
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.activity:activity-ktx:1.9.0'
+    implementation 'androidx.media:media:1.7.0'
+    implementation 'androidx.webkit:webkit:1.11.0'
 }

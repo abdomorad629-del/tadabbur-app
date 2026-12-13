@@ -1,6 +1,141 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+<script>/*I18N*/try{if(localStorage.getItem('tdb_lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
+<style>
+.lgb{margin-top:8px}.lgb button.on,html[lang=en] .lgb [data-lg=en],html:not([lang=en]) .lgb [data-lg=ar]{background:var(--acc);color:var(--onacc)}
+html[lang=en] .mp,html[lang=en] .ayt,html[lang=en] .ayt *{direction:rtl}
+html[lang=en] .tfm{unicode-bidi:plaintext;text-align:start}
+html[lang=en] body{font-family:Cairo,system-ui,sans-serif}
+</style>
+<script>window.__D={"تدبّر": "Tadabbur", "بحث": "Search", "ابحث باسم السورة أو بجزء من آية": "Search surah name or ayah text", "السور": "Surahs", "الأجزاء": "Juz", "علاماتي": "My bookmarks", "مش قادر أحمّل قائمة السور. اتأكد إن النت شغال وحدّث الصفحة.": "Couldn't load the surah list. Check your internet connection and refresh the page.", "الصفحة السابقة": "Previous page", "رقم الصفحة": "Page number", "صفحة": "Page", "الصفحة التالية": "Next page", "الأدوات": "Tools", "الإعدادات": "Settings", "⬇ بدون نت": "⬇ Offline", "إظهار التفسير": "Show tafsir", "حفظ": "Memorize", "علّم الصفحة مقروءة في وردك": "Mark this page as read in your daily wird", "✓ قريتها": "✓ Mark as read", "القارئ": "Reciter", "مشاري العفاسي": "Mishary Alafasy", "محمود خليل الحصري": "Mahmoud Khalil Al-Husary", "محمد صديق المنشاوي": "Muhammad Siddiq Al-Minshawi", "عبد الباسط (مرتل)": "Abdul Basit (Murattal)", "عبد الرحمن السديس": "Abdur-Rahman As-Sudais", "ماهر المعيقلي": "Maher Al-Muaiqly", "ياسر الدوسري": "Yasser Ad-Dossari", "أحمد النفيس": "Ahmad Al-Nufais", "سعود الشريم": "Saud Ash-Shuraim", "علي الحذيفي": "Ali Al-Hudhaify", "أبو بكر الشاطري": "Abu Bakr Ash-Shatri", "أحمد العجمي": "Ahmad Al-Ajmi", "هاني الرفاعي": "Hani Ar-Rifai", "الحصري (مجوّد)": "Al-Husary (Mujawwad)", "الحصري (معلّم)": "Al-Husary (Muallim)", "أحمد نعينع": "Ahmad Neana", "المنشاوي (مجوّد)": "Al-Minshawi (Mujawwad)", "محمد أيوب": "Muhammad Ayyub", "محمد جبريل": "Muhammad Jibreel", "سعد الغامدي": "Saad Al-Ghamdi", "ناصر القطامي": "Nasser Al-Qatami", "فارس عباد": "Fares Abbad", "عبد الله بصفر": "Abdullah Basfar", "علي جابر": "Ali Jaber", "الآية السابقة": "Previous ayah", "شغّل": "Play", "الآية التالية": "Next ayah", "اسحب لتغيير الارتفاع": "Drag to resize", "التفسير": "Tafsir", "تغيير الارتفاع": "Resize", "تصغير الخط": "Smaller text", "أ−": "A−", "تكبير الخط": "Larger text", "أ+": "A+", "الميسر": "Al-Muyassar", "الجلالين": "Al-Jalalayn", "اردو — جالندھری": "Urdu — Jalandhry", "إغلاق": "Close", "تفسير": "Tafsir", "تشغيل": "Play", "نسخ": "Copy", "مشاركة": "Share", "علامة": "Bookmark", "صورة": "Image", "معنى كلمة": "Word meaning", "حفظتها": "I memorized it", "وضع الحفظ": "Memorization mode", "من سورة": "From surah", "الآية": "Ayah", "إلى سورة": "To surah", "كرّر كل آية": "Repeat each ayah", "مرة واحدة": "Once", "٣ مرات": "3 times", "٥ مرات": "5 times", "١٠ مرات": "10 times", "لحد ما أوقّفه": "Until I stop it", "كرّر المقطع كله": "Repeat the whole passage", "مرتين": "Twice", "وقفة بعد كل آية عشان تردد": "Pause after each ayah so I can repeat", "من غير وقفة": "No pause", "وقفة قصيرة": "Short pause", "وقفة متوسطة": "Medium pause", "وقفة طويلة": "Long pause", "أخفي الآيات عشان أختبر نفسي (اضغط الآية ضغطتين لتظهرها)": "Hide the ayahs to test myself (double-tap an ayah to reveal it)", "ابدأ الحفظ": "Start memorizing", "التفسير الميسر": "Al-Muyassar Tafsir", "تفسير الجلالين": "Tafsir Al-Jalalayn", "القارئ الافتراضي": "Default reciter", "التنزيلات": "Downloads", "اختار النطاق، وبعدين نزّل اللي محتاجه. كل مربع شغّال لوحده.": "Choose a range, then download what you need. Each box works on its own.", "النطاق": "Range", "سورة": "Surah", "جزء": "Juz", "المصحف كله": "Whole Mushaf", "القراءة 🎧": "Recitation 🎧", "الصوت بالقارئ المختار": "Audio for the selected reciter", "⬇ نزّل": "⬇ Download", "حذف": "Delete", "التفسير 📝": "Tafsir 📝", "التفسير المختار فوق": "The tafsir selected above", "شرح التطبيق": "App guide", "إيقاف التنزيل": "Stop downloading", "التصفح والبحث": "Browse & search", "السورة": "Surah", "الجزء": "Juz", "رقم الصفحة (١ - ٦٠٤)": "Page number (1 - 604)", "العلامات المرجعية": "Bookmarks", "التفاسير والمعاني": "Tafsir & meanings", "إظهار / إخفاء التفسير مع الصفحة": "Show / hide tafsir with the page", "التلاوة والتحفيظ": "Recitation & memorization", "مؤقّت النوم": "Sleep timer", "مؤقّت النوم: بدون": "Sleep timer: off", "يقف بعد ١٥ دقيقة": "Stops after 15 minutes", "يقف بعد ٣٠ دقيقة": "Stops after 30 minutes", "يقف بعد ٤٥ دقيقة": "Stops after 45 minutes", "يقف بعد ساعة": "Stops after 1 hour", "وردي وحفظي": "My wird & memorization", "وردي والختمة": "My daily wird & Khatma", "مراجعة الحفظ": "Memorization review", "الخيارات": "Options", "اقتراح أو شكوى": "Suggestion or complaint", "حمّل الصفحة الحالية بدون نت": "Download the current page for offline use", "تنزيل سور وأجزاء بدون نت": "Download surahs & juz for offline use", "المساعدة": "Help", "© مطور البرنامج عبدالبديع مراد عبدالعظيم": "© App developer: Abdulbadie Murad Abdulazim", "موافق": "OK", "انتهى مؤقّت النوم": "Sleep timer ended", "اكتب رسالتك واضغط واتساب، وهتفتح جاهزة تبعتها للمطوّر": "Write your message and tap WhatsApp. It opens ready to send to the developer.", "النوع": "Type", "اقتراح": "Suggestion", "شكوى": "Complaint", "مشكلة في التطبيق": "App problem", "إرسال": "Send", "واتساب": "WhatsApp", "إيميل": "Email", "تيليجرام": "Telegram", "نسخ الرسالة": "Copy message", "تم تجهيز رسالتك": "Your message is ready", "كمّل الإرسال من واتساب. شكرًا ليك.": "Finish sending from WhatsApp. Thank you.", "تمام": "Done", "اضغط على أي عنوان يفتح الشرح بتاعه.": "Tap any heading to open its guide.", "القراءة والتنقل": "Reading & navigation", "اسحب الصفحة يمين أو شمال، أو استخدم الأسهم ‹ › فوق، عشان تقلّب الصفحات.": "Swipe the page left or right, or use the ‹ › arrows at the top, to turn pages.", "من <b>☰</b> ثم <b>التصفح والبحث</b>: اختار سورة أو جزء، أو اكتب رقم صفحة، أو ابحث باسم السورة أو بجزء من آية، وتلاقي كمان <b>العلامات المرجعية</b>.": "From <b>☰</b> then <b>Browse & search</b>: pick a surah or juz, type a page number, or search by surah name or part of an ayah. You'll also find your <b>bookmarks</b> there.", "<b>ضغطتين</b> على أي آية بتشغّلها. <b>ضغطة طويلة</b> عليها بتفتح قايمة: تفسير، تشغيل، نسخ، مشاركة، علامة، صورة، معنى كلمة، حفظتها.": "<b>Double-tap</b> any ayah to play it. <b>Long-press</b> it to open a menu: tafsir, play, copy, share, bookmark, image, word meaning, memorized.", "للتكبير والتصغير: <b>انقر مرتين</b> على الصفحة (في مكان فاضي، مش على آية).": "To zoom in or out: <b>double-tap</b> the page (on an empty area, not on an ayah).", "الصفحات نفسها (النص والخط) جوه تطبيق الأندرويد وبتشتغل من غير نت.": "The Mushaf pages themselves (text and font) are inside the Android app and work offline.", "لإظهار رسالة الشكر: <b>اضغط مرتين</b> على اللوجو.": "To show the thank-you message: <b>double-tap</b> the logo.", "الصوت والقرّاء": "Audio & reciters", "زرار التشغيل بيشغّل من الآية الحالية، وبيكمّل ويقلّب الصفحات لوحده.": "The play button plays from the current ayah, then continues and turns the pages by itself.", "اختار القارئ من القايمة اللي تحت. أحمد النفيس صوته محتاج نت.": "Choose the reciter from the list below. Ahmad Al-Nufais's audio needs internet.", "الصوت بيكمّل والشاشة مقفولة، وبيظهر إشعار فيه زرار تشغيل وإيقاف.": "Audio keeps playing with the screen off, and a notification with play and pause buttons appears.", "<b>مؤقّت النوم</b>: ☰ ثم <b>التلاوة والتحفيظ</b>، وتختار بعد قد إيه الصوت يقف لوحده.": "<b>Sleep timer</b>: ☰ then <b>Recitation & memorization</b>, and choose how long until the audio stops by itself.", "التفسير والترجمات ومعنى الكلمة": "Tafsir, translations & word meaning", "زرار <b>إظهار التفسير</b> بيفتح لوحة تحت. تختار منها الميسر أو الجلالين أو ترجمة بلغة تانية، وتكبّر الخط بـ أ+.": "The <b>Show tafsir</b> button opens a panel below. Choose Al-Muyassar, Al-Jalalayn, or a translation in another language, and enlarge the text with A+.", "<b>معنى كلمة</b>: ضغطة طويلة على الكلمة ثم \"معنى كلمة\". محتاج نت.": "<b>Word meaning</b>: long-press the word itself, then \"Word meaning\". Needs internet.", "دوس <b>حفظ</b> تحت (أو ☰ ثم <b>وضع الحفظ</b>)، واختار من أنهي سورة وآية لحد أنهي سورة وآية.": "Tap <b>Memorize</b> below (or ☰ then <b>Memorization mode</b>), and choose which surah and ayah to start from and where to end.", "اختار تكرار كل آية، وتكرار المقطع كله، ووقفة بعد كل آية عشان تردد وراء الشيخ.": "Choose how many times to repeat each ayah, how many times to repeat the whole passage, and a pause after each ayah so you can repeat after the reciter.", "<b>أخفي الآيات</b> عشان تختبر نفسك. اضغط الآية ضغطتين لتظهرها.": "<b>Hide the ayahs</b> to test yourself. Double-tap an ayah to reveal it.", "لو دوست إيقاف مؤقت بزرار التشغيل، الحفظ بيفضل شغّال وتكمّل بعدين. الإنهاء بيكون بزرار <b>إيقاف الحفظ</b>.": "If you pause with the play button, memorization keeps going and you can resume later. To end it, use the <b>Stop memorizing</b> button.", "إيقاف الحفظ": "Stop memorizing", "الورد والختمة": "Wird & Khatma", "من ☰ ثم <b>وردي وحفظي</b> ثم <b>وردي والختمة</b>. اختار وردك اليومي من صفحة لحد جزء كامل، واختار <b>طريقة حساب الورد</b>:": "From ☰ then <b>My wird & memorization</b> then <b>My daily wird & Khatma</b>. Choose your daily wird from one page up to a full juz, and choose <b>how the wird is counted</b>:", "<b>تلقائي (بالوقت):</b> الصفحة بتتحسب لما تفضل عليها ٨ ثواني، أو لما تسمعها بالتلاوة لحد آخر آية فيها.": "<b>Automatic (by time):</b> a page counts when you stay on it for 8 seconds, or when you listen to it through to its last ayah.", "<b>بالزرار:</b> بيظهر زرار <b>✓ قريتها</b> في الشريط اللي تحت، وأنت اللي بتعلّم الصفحة لما تخلّصها. مفيش حساب بالوقت. ده الأنسب لو بتقرا سور قصيرة، أو بتقرا وانت مش على الصفحة.": "<b>By button:</b> a <b>✓ Mark as read</b> button appears in the bar below, and you mark the page yourself when you finish it. No time-based counting. Best if you read short surahs, or read away from the page.", "بيحسب لك: قريت كام النهارده، وتقدّمك في الختمة (٦٠٤ صفحة)، وعدد الأيام المتتالية اللي كمّلت فيها وردك. كل صفحة بتتحسب مرة واحدة في اليوم.": "It tracks how much you read today, your progress through the Khatma (604 pages), and the number of consecutive days you completed your wird. Each page counts once a day.", "كل ده محفوظ على موبايلك. لو مسحت بيانات التطبيق أو حذفته، بيروح.": "All of this is stored on your phone. If you clear the app's data or uninstall it, it's lost.", "التذكير والإشعارات": "Reminders & notifications", "فعّل <b>ذكّرني بوردي كل يوم</b>، واختار الوقت، واقبل إذن الإشعارات. وبعدها دوس <b>جرّب الإشعار الآن</b> تتأكد إنه شغّال.": "Turn on <b>Remind me of my wird every day</b>, choose the time, and allow notifications. Then tap <b>Test notification now</b> to make sure it works.", "ذكّرني بوردي كل يوم": "Remind me of my wird every day", "جرّب الإشعار الآن": "Test notification now", "لو الإشعار ما ظهرش: إعدادات الموبايل ثم التطبيقات ثم تدبّر ثم الإشعارات، وتأكد إنها شغّالة.": "If the notification doesn't appear: phone Settings, then Apps, then Tadabbur, then Notifications, and make sure they're on.", "في إعدادات البطارية للتطبيق اختار <b>بدون قيود</b>، لأن بعض الموبايلات (شاومي، أوبو، فيفو، سامسونج، هواوي) بتقفل التطبيق وتلغي التذكير.": "In the app's battery settings choose <b>Unrestricted</b>, because some phones (Xiaomi, Oppo, Vivo, Samsung, Huawei) close the app and cancel the reminder.", "لو قفلت التطبيق بـ \"إيقاف إجباري\" التذكير بيقف لحد ما تفتحه تاني. ووقته تقريبي وممكن يتأخر دقايق.": "If you \"Force stop\" the app, the reminder stops until you open it again. The time is approximate and may be a few minutes late.", "ضغطة طويلة على أي آية ثم <b>حفظتها</b> بتعلّم الصفحة محفوظة.": "Long-press any ayah then <b>I memorized it</b> to mark the page as memorized.", "بترجعلك للمراجعة بعد ١ و٣ و٧ و١٤ و٣٠ و٦٠ يوم.": "It comes back for review after 1, 3, 7, 14, 30 and 60 days.", "☰ ثم <b>وردي وحفظي</b> ثم <b>مراجعة الحفظ</b>: <b>افتح</b> الصفحة، أو <b>✓ راجعتها</b> فتتأجل المراجعة الجاية، أو <b>نسيت</b> فترجع تراجعها من الأول.": "☰ then <b>My wird & memorization</b> then <b>Memorization review</b>: <b>Open</b> the page, or <b>✓ Reviewed</b> to push the next review later, or <b>Forgot</b> to start reviewing it again from the beginning.", "افتح": "Open", "✓ راجعتها": "✓ Reviewed", "نسيت": "Forgot", "القراءة بدون نت والتنزيلات": "Offline reading & downloads", "صفحات المصحف نفسها في تطبيق الأندرويد بتفتح من غير نت.": "The Mushaf pages themselves in the Android app open without internet.", "الصوت والتفسير محتاجين نت، إلا لو نزّلتهم قبل كده: ⚙ ثم <b>التنزيلات</b>، أو ☰ ثم <b>التنزيلات</b>.": "Audio and tafsir need internet unless you downloaded them earlier: ⚙ then <b>Downloads</b>, or ☰ then <b>Downloads</b>.", "الصوت اللي بتنزّله بيشتغل بنفس القارئ اللي نزّلت بيه بس. أحمد النفيس مش بيتنزّل.": "Downloaded audio only plays with the same reciter you downloaded it with. Ahmad Al-Nufais can't be downloaded.", "صورة الآية والمشاركة": "Ayah image & sharing", "ضغطة طويلة على الآية ثم <b>صورة</b>: بتعمل صورة بإطار ذهبي واللوجو، وتبعتها من قايمة المشاركة.": "Long-press the ayah then <b>Image</b>: it creates an image with a golden frame and the logo, which you can send from the share sheet.", "<b>مشاركة</b> بتبعت نص الآية، و<b>نسخ</b> بينسخه.": "<b>Share</b> sends the ayah text, and <b>Copy</b> copies it.", "الوضع الليلي وحجم الصفحة": "Night mode & page size", "☰ ثم <b>الخيارات</b>: اختار فاتح أو ليلي.": "☰ then <b>Options</b>: choose Light or Dark.", "لتكبير الصفحة أو تصغيرها: انقر مرتين عليها.": "To zoom the page in or out: double-tap it.", "لو حصلت مشكلة": "If something goes wrong", "<b>الصوت وقف:</b> اتأكد من النت، وجرّب قارئ تاني.": "<b>Audio stopped:</b> check your internet and try another reciter.", "<b>الصفحة ظهرت بالنص العادي:</b> معناها إن الخط ما اتحمّلش. ارجع للصفحة وانت على نت.": "<b>The page shows in plain text:</b> it means the font didn't load. Go back to the page while online.", "<b>مفيش إشعار:</b> شوف \"التذكير والإشعارات\" فوق.": "<b>No notification:</b> see \"Reminders & notifications\" above.", "<b>عندك اقتراح أو شكوى:</b> ☰ ثم <b>الخيارات</b> ثم <b>اقتراح أو شكوى</b>.": "<b>Have a suggestion or complaint?</b> ☰ then <b>Options</b> then <b>Suggestion or complaint</b>.", "وردي اليومي": "My daily wird", "تفعيل الورد اليومي": "Enable daily wird", "تم تفعيل الورد اليومي": "Daily wird turned on", "اختار \"السماح\" عشان الصوت والتذكير يفضلوا شغّالين والتطبيق مقفول": "Choose \"Allow\" so audio and reminders keep working while the app is closed", "تم إيقاف الورد اليومي": "Daily wird turned off", "صفحة واحدة": "One page", "صفحتين": "Two pages", "٣ صفحات": "3 pages", "٥ صفحات": "5 pages", "١٠ صفحات": "10 pages", "جزء كامل (٢٠ صفحة)": "A full juz (20 pages)", "تلقائي (بالوقت)": "Automatic (by time)", "بالزرار (أنا أعلّم)": "By button (I mark it)", "في الطريقة التانية بيظهر زرار ✓ قريتها تحت، وأنت اللي بتعلّم الصفحة اللي خلّصتها. مناسب لو بتقرا سور قصيرة.": "With the second option, a ✓ Mark as read button appears below, and you mark the pages you finished. Good if you read short surahs.", "كمّل من آخر صفحة": "Continue from the last page", "تذكير يومي": "Daily reminder", "الوقت": "Time", "إعادة ضبط الختمة": "Reset Khatma", "صورة الآية": "Ayah image", "حفظ الصورة": "Save image", "معنى الكلمة": "Word meaning", "لغة المعنى": "Meaning language", "اردو": "Urdu", "المعنى كلمة بكلمة من quran.com، ومحتاج نت أول مرة لكل آية.": "Word-by-word meaning from quran.com; needs internet the first time for each ayah.", "أهلًا بيك في تدبّر": "Welcome to Tadabbur", "رحلتك مع القرآن بتبدأ من هنا. خطوة صغيرة كل يوم، وتكمّل بإذن الله.": "Your journey with the Quran starts here. One small step every day, God willing.", "ابدأ من الفاتحة": "Start from Al-Fatiha", "تصفّح السور": "Browse surahs", "☀ فاتح": "☀ Light", "🌙 ليلي": "🌙 Dark", "فاتح": "Light", "ليلي": "Dark", "حصلت مشكلة في تحميل الصفحة.": "There was a problem loading the page.", "مفيش نت، والصفحة دي مش محمّلة على الجهاز.": "No internet, and this page isn't downloaded on the device.", "جرّب تاني": "Try again", "بنحمّل الصفحة…": "Loading the page…", "بندوّر…": "Searching…", "البحث في الآيات محتاج نت أول مرة بس، وبعدها بيشتغل من غير نت.": "Searching inside ayahs needs internet the first time only, then it works offline.", "مفيش علامات لسه. اضغط ضغطة طويلة على أي آية واختار \"علامة\".": "No bookmarks yet. Long-press any ayah and choose \"Bookmark\".", "مفيش علامات لسه. اضغط ضغطة طويلة على أي آية واختار علامة.": "No bookmarks yet. Long-press any ayah and choose Bookmark.", "مفيش نتيجة. جرّب كلمة تانية.": "No results. Try another word.", "مفيش نتيجة.": "No results.", "مفيش نتايج، أو البحث محتاج نت.": "No results, or the search needs internet.", "البحث في الآيات محتاج نت أول مرة.": "Searching inside ayahs needs internet the first time.", "مكية": "Meccan", "مدنية": "Medinan", "الانتقال للآية ده محتاج نت. افتح الصفحة من رقمها أو من السورة.": "Jumping to this ayah needs internet. Open the page by its number or from the surah.", "التفسير محتاج نت أول مرة، وبعدها بيتحفظ على الجهاز.": "Tafsir needs internet the first time, then it's saved on the device.", "التفسير محتاج نت أول مرة": "Tafsir needs internet the first time", "اتحفظ نص المصحف، تقدر تقرا بدون نت.": "The Mushaf text is saved. You can read offline.", "الصفحة بالنص العادي لأن النت مقطوع.": "The page is shown in plain text because you're offline.", "الشاشة ضيّقة، اتعرضت الصفحة بتنسيق مريح": "The screen is narrow, so the page is shown in a comfortable layout", "توقيت صوت النفيس مش متاح": "Al-Nufais audio timing isn't available", "صوت أحمد النفيس محتاج نت": "Ahmad Al-Nufais's audio needs internet", "الصوت مش متاح للصفحة دي دلوقتي": "Audio isn't available for this page right now", "الصوت مش شغال، اتأكد من النت": "Audio isn't working. Check your internet.", "بنجهّز المقطع…": "Preparing the passage…", "محتاج نت عشان أجهّز المقطع": "Internet is needed to prepare the passage", "⏹ إيقاف الحفظ": "⏹ Stop memorizing", "الحفظ متوقف مؤقتًا، دوس تشغيل تكمّل": "Memorization is paused. Tap play to continue", "✓ محمّلة (احذف)": "✓ Downloaded (delete)", "تحذف تحميل الصفحة دي من الجهاز؟": "Delete this page's download from the device?", "تحميل صوت أحمد النفيس من غير نت مش متاح حاليًا. اختار قارئ تاني للتحميل.": "Downloading Ahmad Al-Nufais's audio for offline use isn't available yet. Choose another reciter to download.", "الصوت مش متاح دلوقتي. اتأكد من النت وجرّب تاني.": "Audio isn't available right now. Check your internet and try again.", "التحميل ماكملش. اتأكد من النت وجرّب تاني، أو جرّب قارئ تاني.": "The download didn't finish. Check your internet and try again, or try another reciter.", "الصفحة اتحمّلت": "Page downloaded", "إخفاء التفسير": "Hide tafsir", "اردو · جالندھری": "Urdu · Jalandhry", "بنحمّل التفسير…": "Loading tafsir…", "شيل العلامة": "Remove bookmark", "شيل من المحفوظ": "Remove from memorized", "تم النسخ": "Copied", "مقدرتش أنسخ": "Couldn't copy", "تم النسخ للمشاركة": "Copied for sharing", "اتشالت العلامة": "Bookmark removed", "اتحطت العلامة": "Bookmark added", "الصوت": "Audio", "مفيش نت": "No internet", "مفيش نت دلوقتي. شغّل النت وجرّب تاني.": "No internet right now. Turn it on and try again.", "اتوقّف": "Stopped", "✓ تم": "✓ Done", "اتحذفت.": "Deleted.", "تحذف تنزيلات \"الصوت\"؟": "Delete the Audio downloads?", "تحذف تنزيلات \"التفسير\"؟": "Delete the Tafsir downloads?", "تحميل صوت أحمد النفيس مش متاح حاليًا": "Ahmad Al-Nufais's audio download isn't available yet", "النهارده": "Today", "أتممت وردك. ما شاء الله!": "You completed your wird. Masha'Allah!", "الختمة": "Khatma", "المواظبة": "Streak", "الصفحة بتتحسب لما تدوس ✓ قريتها اللي في الشريط تحت.": "A page counts when you tap ✓ Mark as read in the bar below.", "الصفحة بتتحسب لما تفضل عليها ٨ ثواني، أو تسمعها لآخرها.": "A page counts when you stay on it for 8 seconds, or listen to it to the end.", "التذكير بيوصلك كإشعار حتى لو التطبيق مقفول.": "The reminder reaches you as a notification even when the app is closed.", "التذكير شغّال في تطبيق الأندرويد بس.": "Reminders work in the Android app only.", "✓ اتحسبت": "✓ Counted", "أتممت وردك النهارده ✓ بارك الله فيك": "You completed today's wird ✓ May Allah bless you", "ما شاء الله، ختمت المصحف ✓": "Masha'Allah, you completed the Quran ✓", "الصفحة دي محسوبة في وردك النهارده ✓": "This page is already counted in today's wird ✓", "هيظهر زرار ✓ قريتها تحت. دوس عليه لما تخلّص الصفحة": "A ✓ Mark as read button will appear below. Tap it when you finish the page", "الورد هيتحسب تلقائي بالوقت": "The wird will be counted automatically by time", "اضغط تاني للتأكيد": "Tap again to confirm", "اتصفّرت الختمة": "Khatma reset", "تم تفعيل التذكير اليومي": "Daily reminder turned on", "تم إيقاف التذكير": "Reminder turned off", "الإشعارات مقفولة للتطبيق، فعّلها من الصفحة اللي هتفتح": "Notifications are off for the app. Turn them on from the page that opens", "بعتنالك إشعار تجريبي. لو ما ظهرش، راجع إعدادات البطارية للتطبيق": "We sent you a test notification. If it doesn't show, check the app's battery settings", "المحفوظ": "Memorized", "علّم الصفحة من الضغطة الطويلة على أي آية ثم \"حفظتها\". بترجعلك للمراجعة بعد ١ و٣ و٧ و١٤ و٣٠ و٦٠ يوم.": "Mark a page by long-pressing any ayah then \"I memorized it\". It comes back for review after 1, 3, 7, 14, 30 and 60 days.", "مفيش مراجعة مستحقة النهارده. ما شاء الله.": "Nothing is due for review today. Masha'Allah.", "لسه ماسجّلتش صفحات محفوظة.": "You haven't recorded any memorized pages yet.", "اتشالت من المحفوظ": "Removed from memorized", "بنجيب المعنى…": "Fetching the meaning…", "المعنى محتاج نت أول مرة لكل آية.": "The meaning needs internet the first time for each ayah.", "اضغط ضغطة طويلة على الكلمة نفسها": "Long-press the word itself", "اتلغى مؤقّت النوم": "Sleep timer cancelled", "اكتب رسالتك الأول": "Write your message first", "انسخ رسالتك وابعتها للمطوّر": "Copy your message and send it to the developer", "محتاج نت عشان تبعت": "Internet is needed to send", "استنى شوية وابعت تاني": "Wait a moment and send again", "بنبعت…": "Sending…", "اتنسخت الرسالة": "Message copied", "ماقدرتش أنسخ، حدّد النص وانسخه": "Couldn't copy. Select the text and copy it", "اتنسخت الرسالة، الصقها في المحادثة": "Message copied. Paste it into the chat", "الرسالة ماوصلتش. جرّب تاني": "The message didn't arrive. Try again", "الرسالة ماوصلتش. جرّب تاني أو ابعت واتساب": "The message didn't arrive. Try again or send via WhatsApp", "إيقاف مؤقت": "Pause", "(شكرًا لكم لاستخدامكم تدبّر)": "(Thank you for using Tadabbur)", "مطور البرنامج": "App developer", "عبدالبديع مراد عبدالعظيم": "Abdulbadie Murad Abdulazim", "تدبّر · القرآن الكريم": "Tadabbur · The Holy Quran", "طريقة حساب الورد": "How the wird is counted", "فوق في نافذة <b>وردي والختمة</b> فيه زرار <b>تفعيل الورد اليومي</b> (شغّال أو مقفول). لو قفلته: كل حاجة في النافذة بتتخفي، والصفحات مبتتحسبش، وزرار ✓ قريتها بيختفي، والتذكير بيقف. بياناتك ما بتتمسحش، ولما ترجّعه كل حاجة بترجع زي ما كانت.": "At the top of the <b>My daily wird & Khatma</b> window there is an <b>Enable daily wird</b> switch (on or off). When you turn it off: everything in the window is hidden, pages are not counted, the ✓ Mark as read button disappears, and the reminder stops. Your data is not deleted, and when you turn it back on everything returns as it was.", "الصوت بيكمّل والشاشة مقفولة أو لما تخرج من التطبيق، وبيظهر إشعار فيه زرار تشغيل وإيقاف. لو سحبت التطبيق من قايمة التطبيقات الأخيرة الصوت بيقف.": "Audio keeps playing with the screen off or when you leave the app, and a notification with play and pause buttons appears. If you swipe the app away from recent apps, the audio stops.", "لو النت ضعف أو الصوت علّق، التطبيق بيحاول يكمّل الآية لوحده قبل ما يوقف.": "If the internet gets weak or the audio hangs, the app tries to continue the ayah by itself before it stops.", "أول مرة تشغّل صوت أو تفعّل التذكير، التطبيق بيطلب منك <b>السماح بالعمل في الخلفية</b>. اختار <b>السماح</b>. لو رفضت: في إعدادات البطارية للتطبيق اختار <b>بدون قيود</b>، لأن بعض الموبايلات (شاومي، أوبو، فيفو، سامسونج، هواوي) بتقفل التطبيق وتلغي التذكير والصوت.": "The first time you play audio or turn on the reminder, the app asks you to <b>allow background activity</b>. Choose <b>Allow</b>. If you declined: in the app battery settings choose <b>Unrestricted</b>, because some phones (Xiaomi, Oppo, Vivo, Samsung, Huawei) close the app and cancel the reminder and audio.", "لو قفلت التطبيق بـ \"إيقاف إجباري\" التذكير بيقف لحد ما تفتحه تاني. على أندرويد ١٣ وأحدث التذكير بيوصل غالبًا في ميعاده بالظبط، وعلى الأقدم ممكن يتأخر دقايق.": "If you \"Force stop\" the app, the reminder stops until you open it again. On Android 13 and newer the reminder usually arrives right on time; on older versions it may be a few minutes late.", "اللغة": "Language", "☰ ثم <b>الخيارات</b>: اختار <b>العربية</b> أو <b>English</b>.": "☰ then <b>Options</b>: choose <b>العربية</b> or <b>English</b>.", "في وضع English القوايم واسم السورة والجزء ورقم الصفحة وأرقام الآيات كلها بتتحول للإنجليزي. نص الآيات نفسه بس بيفضل بالعربي.": "In English mode the menus, surah name, juz, page number and ayah numbers all switch to English. Only the ayah text itself stays in Arabic.", "<b>الصوت بيقطع:</b> اتأكد من النت، واختار <b>السماح</b> للتطبيق يشتغل في الخلفية (أو <b>بدون قيود</b> في إعدادات البطارية)، أو نزّل الصوت قبلها من <b>التنزيلات</b>.": "<b>Audio keeps cutting:</b> check your internet, choose <b>Allow</b> for background activity (or <b>Unrestricted</b> in battery settings), or download the audio first from <b>Downloads</b>.", "لو التذكير أو الصوت بيتأخر أو بيقف على موبايلك (شاومي، أوبو، فيفو، سامسونج، هواوي): في إعدادات البطارية للتطبيق اختار <b>بدون قيود</b>.": "If the reminder or audio is late or stops on your phone (Xiaomi, Oppo, Vivo, Samsung, Huawei): in the app battery settings choose <b>Unrestricted</b>.", "<b>الصوت بيقطع:</b> اتأكد من النت، واختار <b>بدون قيود</b> للتطبيق في إعدادات البطارية، أو نزّل الصوت قبلها من <b>التنزيلات</b>.": "<b>Audio keeps cutting:</b> check your internet, choose <b>Unrestricted</b> for the app in battery settings, or download the audio first from <b>Downloads</b>.", "__title": "Tadabbur | Read, listen to and memorize the Holy Quran"};
+(()=>{
+const JZ=['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن','التاسع','العاشر','الحادي عشر','الثاني عشر','الثالث عشر','الرابع عشر','الخامس عشر','السادس عشر','السابع عشر','الثامن عشر','التاسع عشر','العشرون','الحادي والعشرون','الثاني والعشرون','الثالث والعشرون','الرابع والعشرون','الخامس والعشرون','السادس والعشرون','السابع والعشرون','الثامن والعشرون','التاسع والعشرون','الثلاثون'];
+const nm={'الصوت':'Audio','التفسير':'Tafsir'};
+const pl=(n,o,m)=>n+' '+(+n===1?o:m);
+const lab=x=>{x=(x||'').trim();if(x==='المصحف كله')return 'Whole Mushaf';let m=x.match(/^الجزء (\d+)$/);if(m)return 'Juz '+m[1];m=x.match(/^سورة (.+)$/);if(m)return 'Surah '+m[1];return window.TR?window.TR(x):x};
+const T=s=>window.TR?window.TR(s):s;
+window.__P=[
+ [/^الجزء (\d+)$/,(a,n)=>'Juz '+n],
+ [/^الجزء ([^\d·]+)$/,(a,o)=>{const i=JZ.indexOf(o.trim());return i>=0?'Juz '+(i+1):'Juz '+o}],
+ [/^(?:الجزء (\d+) · )?صفحة (\d+)( · ✓ محفوظة)?$/,(a,j,p,s)=>(j?'Juz '+j+' · ':'')+'Page '+p+(s?' · ✓ Memorized':'')],
+ [/^آية (\d+) · صفحة (\d+)$/,(a,x,p)=>'Ayah '+x+' · Page '+p],
+ [/^آية (\d+) · (\d+)\/(\d+)$/,(a,x,i,t)=>'Ayah '+x+' · '+i+'/'+t],
+ [/^حفظ · جولة (\d+)(?:\/(\d+))? · (\d+)\/(\d+)$/,(a,r,n,i,t)=>'Memorizing · Round '+r+(n?'/'+n:'')+' · '+i+'/'+t],
+ [/^(مكية|مدنية) · (\d+) آية$/,(a,t,n)=>(t==='مكية'?'Meccan':'Medinan')+' · '+pl(n,'ayah','ayahs')],
+ [/^(\d+) آية$/,(a,n)=>pl(n,'ayah','ayahs')],
+ [/^في الآيات: (\d+)(\+?) نتيجة$/,(a,n,p)=>'In ayahs: '+n+p+' '+(+n===1&&!p?'result':'results')],
+ [/^(\d+) نتيجة$/,(a,n)=>pl(n,'result','results')],
+ [/^كمّل من آخر صفحة · (\d+)$/,(a,n)=>'Continue from last page · '+n],
+ [/^عدد الآيات: (\d+)$/,(a,n)=>'Number of ayahs: '+n],
+ [/^بنحمّل (\d+)\/(\d+)$/,(a,d,t)=>'Downloading '+d+'/'+t],
+ [/^(.+) · آيات الصفحة$/,(a,n)=>n+' · Page ayahs'],
+ [/^محمّل: (\d+) من (\d+)$/,(a,n,t)=>'Downloaded: '+n+' of '+t],
+ [/^(الصوت|التفسير) · (.+): صفحة (\d+) \((\d+)\/(\d+)\)(?: · فشل (\d+))?$/,(a,g,l,p,d,t,f)=>nm[g]+' · '+lab(l)+': page '+p+' ('+d+'/'+t+')'+(f?' · failed '+f:'')],
+ [/^فشل (\d+)$/,(a,f)=>'Failed '+f],
+ [/^اتوقّف\. اتحمّل (\d+) صفحة\.$/,(a,n)=>'Stopped. '+pl(n,'page','pages')+' downloaded.'],
+ [/^(الصوت|التفسير): اتحمّل (\d+) وفشل (\d+)\. السبب: (.+)\. اضغط تاني يكمّل الناقص\.$/,(a,g,d,f,r)=>nm[g]+': '+d+' downloaded and '+f+' failed. Reason: '+T(r)+'. Tap again to download the rest.'],
+ [/^✓ (الصوت|التفسير) · (.+): (\d+) صفحة محمّلة\.$/,(a,g,l,n)=>'✓ '+nm[g]+' · '+lab(l)+': '+pl(n,'page','pages')+' downloaded.'],
+ [/^تحذف تنزيلات "(الصوت|التفسير)"؟$/,(a,g)=>'Delete the '+nm[g]+' downloads?'],
+ [/^الصوت (\d+)$/,(a,c)=>'Audio '+c],
+ [/^الصوت مش متاح لصفحة (\d+)$/,(a,n)=>'Audio isn\'t available for page '+n],
+ [/^(\d+) من (\d+) صفحة( ✓)?$/,(a,t,g,k)=>t+' of '+g+' '+(+g===1?'page':'pages')+(k||'')],
+ [/^باقي (\d+) صفحة$/,(a,n)=>pl(n,'page','pages')+' left'],
+ [/^(\d+) من 604 · (\d+)%$/,(a,n,p)=>n+' of 604 · '+p+'%'],
+ [/^لو كمّلت بنفس الورد تختم بعد حوالي (\d+) يوم · ختمات سابقة: (\d+)$/,(a,d,k)=>'If you keep this wird you\'ll finish in about '+pl(d,'day','days')+' · Previous Khatmas: '+k],
+ [/^🔥 (\d+) يوم متتالي$/,(a,n)=>'🔥 '+pl(n,'day','days')+' in a row'],
+ [/^اتحسبت صفحة (\d+) في وردك ✓$/,(a,n)=>'Page '+n+' counted in your wird ✓'],
+ [/^(\d+) صفحة$/,(a,n)=>pl(n,'page','pages')],
+ [/^مستحقة للمراجعة \((\d+)\)$/,(a,n)=>'Due for review ('+n+')'],
+ [/^صفحة (\d+) · (.+)$/,(a,p,n)=>'Page '+p+' · '+n],
+ [/^اتسجّلت صفحة (\d+) محفوظة\. هتفكّرك بمراجعتها بكرة بإذن الله$/,(a,n)=>'Page '+n+' recorded as memorized. We\'ll remind you to review it tomorrow, God willing'],
+ [/^عندك (\d+) صفحة للمراجعة\. افتح ☰ ثم وردي وحفظي$/,(a,n)=>'You have '+pl(n,'page','pages')+' to review. Open ☰ then My wird & memorization'],
+ [/^هيقف بعد (\d+) دقيقة$/,(a,n)=>'Will stop after '+n+' minutes'],
+ [/^سورة (.+) · آية (\d+)$/,(a,s,n)=>'Surah '+s+' · Ayah '+n],
+ [/^سورة (.+)$/,(a,s)=>'Surah '+s],
+ [/^(\d+)\. (.+)$/,(a,n,s)=>n+'. '+s],
+];
+})();
+</script>
+<script>/* ===== i18n: English UI (Quran text stays Arabic) ===== */
+(()=>{
+const AR=/[؀-ۿ]/;
+const EX='.mp,.w,.ln,.ayt,.tfm,.bsm,.fl,.mk,script,style,textarea,.noTr';
+const INL=new Set(['B','I','U','EM','STRONG','SMALL','BR','SPAN','CODE','KBD','A']);
+const W=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٪/g,'%').replace(/،/g,',').replace(/؟/g,'?');
+const N=s=>s.replace(/\s+/g,' ').trim();
+const EN=document.documentElement.lang==='en';
+const D0=window.__D||{}, P=window.__P||[];const D={};for(const k in D0)D[W(N(k))]=D0[k];
+function trs(s){
+ if(typeof s!=='string'||!AR.test(s))return s;
+ const k=N(s);const lead=s.match(/^\s*/)[0],trail=s.match(/\s*$/)[0];
+ const kw=W(k);let r=D[kw];
+ if(r==null){
+  if(r==null)for(const [re,f] of P){const m=kw.match(re);if(m){r=typeof f==='function'?f(...m):kw.replace(re,f);break}}}
+ return r==null?s:lead+r+trail;
+}
+window.TR=s=>EN?trs(s):s;
+window.__miss=[];
+function ex(e){return e.nodeType===1&&e.matches&&e.matches(EX)}
+function attrs(e){
+ for(const a of ['aria-label','title','placeholder','alt']){const v=e.getAttribute&&e.getAttribute(a);if(v&&AR.test(v)){const t=trs(v);if(t!==v)e.setAttribute(a,t);else window.__miss.push(N(v))}}
+}
+function walk(n){
+ if(n.nodeType===3){
+  const p=n.parentNode;if(p&&p.closest&&p.closest(EX))return;
+  if(AR.test(n.data)){const t=trs(n.data);if(t!==n.data)n.data=t;else window.__miss.push(N(n.data))}
+  return}
+ if(n.nodeType!==1||ex(n))return;
+ if(n.closest&&n.closest(EX))return;
+ attrs(n);
+ let direct=false,kids=false,inl=true;
+ for(const c of n.childNodes){
+  if(c.nodeType===3&&AR.test(c.data))direct=true;
+  if(c.nodeType===1){kids=true;if(!INL.has(c.tagName))inl=false}
+ }
+ if(direct&&kids&&inl){
+  const k=N(n.innerHTML);const r=D[W(k)];
+  if(r!=null){n.innerHTML=r;n.querySelectorAll('*').forEach(attrs);return}
+  window.__miss.push(k);
+ }
+ for(const c of Array.from(n.childNodes))walk(c);
+}
+window.__trWalk=walk;
+if(document.documentElement.lang==='en'){
+ const run=()=>{try{document.title=D['__title']||document.title}catch(e){}walk(document.body);
+  const mo=new MutationObserver(recs=>{
+   mo.disconnect();
+   try{for(const r of recs){
+    if(r.type==='childList')r.addedNodes.forEach(n=>walk(n));
+    else if(r.type==='characterData'){const p=r.target.parentNode;if(p)walk(r.target)}
+    else if(r.type==='attributes')attrs(r.target);
+   }}catch(e){}
+   mo.observe(document.body,cfg);
+  });
+  const cfg={childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','placeholder']};
+  mo.observe(document.body,cfg);
+ };
+ const _a=window.alert,_c=window.confirm;
+ window.alert=m=>_a.call(window,trs(String(m)));window.confirm=m=>_c.call(window,trs(String(m)));
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+}
+})();
+</script>
+<script>(()=>{
+const EN=document.documentElement.lang==='en';
+document.addEventListener('click',e=>{
+ const b=e.target.closest&&e.target.closest('[data-lg]');if(!b)return;
+ const v=b.dataset.lg==='en'?'en':'ar';
+ try{localStorage.setItem('tdb_lang',v)}catch(_){}
+ location.reload();
+},true);
+try{const m=window.AndroidMedia;if(m&&m.setLang)m.setLang(EN)}catch(e){}
+})();
+(()=>{if(document.documentElement.lang!=='en')return;
+ const f=()=>{const p=document.getElementById('pv'),n=document.getElementById('nx');if(p)p.textContent='⏮';if(n)n.textContent='⏭'};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();
+})();
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>تدبّر | قرآن كريم قراءة واستماع وحفظ</title>
@@ -13,10 +148,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4eedc;--panel:#fbf7ea;--ink:#12261b;--mute:#5d6b61;--acc:#14532d;--onacc:#fff;--hl:#e3ecd9;--line:#ddd2b4;--gold:#b88a2a;--fs:30px}
-*{box-sizing:border-box}html,body{height:100%;margin:0}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 button,select,input{font:inherit;color:inherit}
 button:focus-visible,select:focus-visible,input:focus-visible,.w:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+:focus:not(:focus-visible){outline:none}
+button,select,summary,.w,[onclick]{transition:filter .08s}
+button:active,select:active,summary:active,.w:active,[onclick]:active,.tpb .tfi:active{filter:brightness(.82)}
 .app{display:grid;grid-template-columns:330px 1fr;height:100%}
 aside{background:var(--panel);border-inline-end:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
 aside h1{margin:0;padding:14px 18px 6px;font:700 26px Cairo;display:flex;align-items:center;gap:10px;color:var(--acc)}aside h1 img{border-radius:11px}
@@ -69,6 +207,28 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
 .sheet h3{margin:0 0 12px;font:700 20px Cairo;color:var(--acc)}.mf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mf label,.ck{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}.mf select{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px;color:var(--ink)}
 .ck{flex-direction:row;align-items:center;gap:8px;margin-top:10px;color:var(--ink);font-size:14px}
+.wsw{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);font:700 15px Cairo;color:var(--ink)}
+.sw{position:relative;flex:none;width:52px;height:30px;border-radius:999px;border:0;padding:0;background:#9aa59d;cursor:pointer;transition:background .2s;-webkit-tap-highlight-color:transparent}
+.sw::after{content:'';position:absolute;top:3px;inset-inline-start:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);transition:inset-inline-start .2s}
+.sw[aria-checked=true]{background:var(--acc)}
+.sw[aria-checked=true]::after{inset-inline-start:25px;background:var(--onacc)}
+:root[data-theme=dark] .sw[aria-checked=false]{background:#3a4f43}
+.ban b::before,.ban b::after{margin-inline:10px}
+html[lang=en] .mh span,html[lang=en] .ban b,html[lang=en] .ban span{direction:ltr;unicode-bidi:isolate;font-family:Cairo,system-ui,sans-serif}
+html[lang=en] .ban b{font-size:24px;font-weight:700}
+html[lang=en] .ban b::before,html[lang=en] .ban b::after{margin-inline:6px}
+@media(max-width:860px){html[lang=en] .ban b{font-size:18px}}
+#csO{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}#csO[hidden]{display:none}
+#csP{width:100%;max-width:560px;max-height:68%;overflow:auto;background:var(--panel);border-top:2px solid var(--gold);border-radius:20px 20px 0 0;padding:10px 10px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.3);animation:csU .18s ease-out}
+@keyframes csU{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+#csP::before{content:'';display:block;width:42px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 8px}
+#csP .gr{font:700 13px Cairo;color:var(--mute);padding:10px 14px 4px}
+#csP button{display:flex;align-items:center;gap:12px;width:100%;text-align:start;padding:13px 14px;margin:2px 0;border:0;border-radius:12px;background:transparent;color:var(--ink);font:600 16px Cairo;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#csP button::before{content:'';flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);box-sizing:border-box}
+#csP button[aria-selected=true]{background:var(--hl);color:var(--acc)}
+#csP button[aria-selected=true]::before{border-color:var(--acc);background:radial-gradient(circle,var(--acc) 0 42%,transparent 46%)}
+#csP button:active{background:var(--hl)}#csP button:disabled{opacity:.45}
+@media(min-width:861px){#csO{align-items:center}#csP{border-radius:20px;border:2px solid var(--gold);max-height:70%;width:420px}#csP::before{display:none}}
 .go{margin-top:14px;width:100%;border:0;border-radius:12px;background:var(--acc);color:var(--onacc);padding:12px;font:700 16px Cairo;cursor:pointer}
 #toast{position:fixed;bottom:120px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 18px;border-radius:999px;z-index:40;font-size:14px}#toast[hidden]{display:none}
 @media(min-width:861px) and (min-height:501px),(min-width:861px) and (pointer:fine){.bar,.sheet{inset-inline-start:330px}}
@@ -105,14 +265,31 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
 .dp{display:flex;flex-direction:column}.dp>*{flex:none}
 .top>img,.dh>img,aside img,h1>img,.hero img{touch-action:manipulation}
 .dcp{margin-top:auto;padding:14px 12px calc(12px + env(safe-area-inset-bottom));text-align:center;font:400 9px/1.6 Cairo;color:var(--mute);opacity:.7;user-select:none}
-#cr{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.55)}#cr[hidden]{display:none}
+#cr,#sl,#fb{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.55)}#cr[hidden],#sl[hidden],#fb[hidden]{display:none}
 .crb{width:min(92vw,380px);padding:30px 22px 22px;text-align:center;background:var(--panel);color:var(--ink);border:2px solid var(--acc);border-radius:22px;outline:1.5px solid var(--gold);outline-offset:-9px;box-shadow:0 12px 40px rgba(0,0,0,.4);animation:crin .35s ease-out}
 .crb>img{display:block;width:84px;height:84px;margin:0 auto 10px;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
 .crb h3{margin:0 0 6px;font:400 26px/1.7 'Amiri Quran',serif;color:var(--acc);min-height:3.4em}
 .crb p{margin:0;font:600 14px Cairo;color:var(--mute);min-height:1.7em}
 .crb strong{display:block;margin:4px 0 22px;font:700 20px/1.7 Cairo;color:var(--gold);min-height:1.7em}
 .crb button{border:0;border-radius:999px;background:var(--acc);color:var(--onacc);padding:9px 38px;font:700 16px Cairo;cursor:pointer}
+.fbb{padding:24px 18px 18px}.fbb h3{min-height:0;margin:0 0 4px;font:700 22px/1.7 Cairo}.fbb p{margin:0 0 10px;min-height:0;font:600 13px Cairo}
+.fbb select,.fbb textarea{display:block;width:100%;box-sizing:border-box;margin:6px 0;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:600 15px Cairo;text-align:right}
+.fbb textarea{resize:none;min-height:120px}
+.fbok{display:none;text-align:center;padding:6px 0 4px}.fbb.done .fbf{display:none}.fbb.done .fbok{display:block}
+.fbok svg{width:110px;height:110px;display:block;margin:0 auto 6px}
+.fbok circle{fill:none;stroke:var(--acc);stroke-width:5;stroke-dasharray:302;stroke-dashoffset:302;animation:fbc .65s ease-out forwards}
+.fbok path{fill:none;stroke:var(--acc);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70;animation:fbc .45s .6s ease-out forwards}
+@keyframes fbc{to{stroke-dashoffset:0}}
+.fbr{display:flex;gap:8px;margin-top:8px}.fbr button{flex:1;padding:9px 6px!important;font-size:14px!important}.fbb .sec{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
 @keyframes crin{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+
+#shHp details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg);overflow:hidden}
+#shHp summary{list-style:none;cursor:pointer;padding:12px 14px;font:700 15px Cairo;color:var(--acc);background:var(--hl)}
+#shHp summary::-webkit-details-marker{display:none}#shHp summary::after{content:"▾";float:left}#shHp details[open]>summary::after{content:"▴"}
+#shHp .hb{padding:10px 14px 12px;font-size:14px;line-height:1.9;color:var(--ink)}
+#shHp .hb p{margin:0 0 8px}#shHp .hb ul{margin:0 0 8px;padding:0 18px 0 0}#shHp .hb li{margin:3px 0}
+#shHp .hb b{color:var(--acc)}#shHp .hint{font-size:13px;color:var(--mute);margin:0 0 10px}
+#shHp{max-height:86%}
 #dr{position:fixed;inset:0;z-index:60;display:flex;justify-content:flex-start;background:rgba(0,0,0,.42)}#dr[hidden]{display:none}
 .dp{width:min(84vw,360px);height:100%;overflow:auto;background:var(--panel);color:var(--ink);box-shadow:-4px 0 18px rgba(0,0,0,.25);animation:dsl .2s ease-out}
 @keyframes dsl{from{transform:translateX(100%)}}
@@ -154,6 +331,18 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
 .tpb h5{margin:10px 0 6px;color:var(--mute);font:700 12px Cairo}
 .app.tpo #reader{padding-bottom:calc(var(--bh,70px) + var(--th,260px) + 14px)!important}
 @media(min-width:861px) and (min-height:501px),(min-width:861px) and (pointer:fine){#tp{inset-inline-start:330px}}
+
+/* ===== v2: ورد، حفظ، صورة، معنى ===== */
+#menu{flex-wrap:wrap;max-width:min(320px,94vw)}
+.pbw{height:10px;background:var(--hl);border-radius:6px;overflow:hidden;margin:6px 0 12px}.pbw i{display:block;height:100%;background:var(--acc);transition:width .4s}
+.wcd{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--bg)}.wcd b{color:var(--acc);font:700 15px Cairo}
+.wbig{font:700 22px Cairo;color:var(--ink)}
+.hvr{display:flex;align-items:center;gap:8px;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;background:var(--bg)}.hvr>div{display:flex;gap:6px;flex-wrap:wrap}
+.hvr .tb{padding:6px 10px;font-size:13px}
+.tfm,.tfi{unicode-bidi:plaintext;text-align:start}
+#shI img{width:100%;max-height:52vh;object-fit:contain;border-radius:12px;border:1px solid var(--line)}
+.wgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px;margin-top:10px}.wgr div{border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center;background:var(--bg);font-size:12px;color:var(--mute);unicode-bidi:plaintext}.wgr div b{display:block;font:400 22px/1.6 'Amiri Quran',serif;color:var(--ink)}.wgr div.sel{border-color:var(--acc);background:var(--hl)}
+.wmain{text-align:center;padding:6px 0}.wmain .a{font:400 40px/1.6 'Amiri Quran',serif}.wmain .m{font:700 20px Cairo;color:var(--acc);unicode-bidi:plaintext}
 </style>
 </head>
 <body>
@@ -179,6 +368,7 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
    <div class="trk"><i id="pf"></i></div>
    <button class="tb" id="bt">إظهار التفسير</button>
    <button class="tb" id="bm">حفظ</button>
+   <button class="tb" id="rd" hidden aria-label="علّم الصفحة مقروءة في وردك">✓ قريتها</button>
    <svg class="ic2" viewBox="0 0 40 40" width="26" height="26" fill="none" aria-hidden="true"><path d="M20 32L9 29V17l11 3zM20 32l11-3V17l-11 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M15 12q5-4 10 0M11 8q9-7 18 0" stroke="#a67c1f" stroke-width="1.8" stroke-linecap="round"/></svg>
    <select id="rec" aria-label="القارئ">
     <option value="ar.alafasy">مشاري العفاسي</option>
@@ -188,6 +378,7 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
     <option value="ar.abdurrahmaansudais">عبد الرحمن السديس</option>
     <option value="ar.mahermuaiqly">ماهر المعيقلي</option>
     <option value="ed:Yasser_Ad-Dussary_128kbps">ياسر الدوسري</option>
+    <option value="nf:alnufais">أحمد النفيس</option>
     <option value="ar.saoodshuraym">سعود الشريم</option><option value="ar.hudhaify">علي الحذيفي</option><option value="ar.shaatree">أبو بكر الشاطري</option><option value="ar.ahmedajamy">أحمد العجمي</option><option value="ar.hanirifai">هاني الرفاعي</option><option value="ar.husarymujawwad">الحصري (مجوّد)</option><option value="ed:Husary_Muallim_128kbps">الحصري (معلّم)</option><option value="ed:Ahmed_Neana_128kbps">أحمد نعينع</option><option value="ar.minshawimujawwad">المنشاوي (مجوّد)</option><option value="ar.muhammadayyoub">محمد أيوب</option><option value="ar.muhammadjibreel">محمد جبريل</option><option value="ed:Ghamadi_40kbps">سعد الغامدي</option><option value="ed:Nasser_Alqatami_128kbps">ناصر القطامي</option><option value="ed:Fares_Abbad_64kbps">فارس عباد</option><option value="ed:Abdullah_Basfar_192kbps">عبد الله بصفر</option><option value="ed:Ali_Jaber_64kbps">علي جابر</option>
    </select>
    <div class="ctl">
@@ -200,8 +391,8 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
   </div>
  </main>
 </div>
-<div id="tp" hidden><div class="tph" id="tph" aria-label="اسحب لتغيير الارتفاع"><i></i></div><div class="tpt"><b id="tpn">التفسير</b><button class="ic" id="tpz" aria-label="تغيير الارتفاع">⇕</button><button class="ic" id="tpm" aria-label="تصغير الخط">أ−</button><button class="ic" id="tpp" aria-label="تكبير الخط">أ+</button><select id="tpe" aria-label="التفسير"><option value="ar.muyassar">الميسر</option><option value="ar.jalalayn">الجلالين</option></select><button class="ic" id="tpx" aria-label="إغلاق">✕</button></div><div class="tpb" id="tpb"></div></div>
-<div id="menu" hidden><button data-m="t">تفسير</button><button data-m="p">تشغيل</button><button data-m="c">نسخ</button><button data-m="s">مشاركة</button><button data-m="b">علامة</button></div>
+<div id="tp" hidden><div class="tph" id="tph" aria-label="اسحب لتغيير الارتفاع"><i></i></div><div class="tpt"><b id="tpn">التفسير</b><button class="ic" id="tpz" aria-label="تغيير الارتفاع">⇕</button><button class="ic" id="tpm" aria-label="تصغير الخط">أ−</button><button class="ic" id="tpp" aria-label="تكبير الخط">أ+</button><select id="tpe" aria-label="التفسير"><option value="ar.muyassar">الميسر</option><option value="ar.jalalayn">الجلالين</option><optgroup label="ترجمات"><option value="en.sahih">English — Sahih International</option><option value="en.pickthall">English — Pickthall</option><option value="fr.hamidullah">Français — Hamidullah</option><option value="es.cortes">Español — Cortes</option><option value="de.aburida">Deutsch — Abu Rida</option><option value="tr.diyanet">Türkçe — Diyanet</option><option value="ur.jalandhry">اردو — جالندھری</option><option value="id.indonesian">Indonesia — Bahasa</option><option value="ru.kuliev">Русский — Кулиев</option><option value="bn.bengali">বাংলা — মুহিউদ্দীন খান</option></optgroup></select><button class="ic" id="tpx" aria-label="إغلاق">✕</button></div><div class="tpb" id="tpb"></div></div>
+<div id="menu" hidden><button data-m="t">تفسير</button><button data-m="p">تشغيل</button><button data-m="c">نسخ</button><button data-m="s">مشاركة</button><button data-m="b">علامة</button><button data-m="i">صورة</button><button data-m="w">معنى كلمة</button><button data-m="h">حفظتها</button></div>
 <div class="sheet" id="shT" hidden></div>
 <div class="sheet" id="shM" hidden>
  <button class="tb x" data-x aria-label="إغلاق">✕</button>
@@ -211,14 +402,14 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
  <div class="mf"><label>كرّر كل آية<select id="m3"><option value="1">مرة واحدة</option><option value="3">٣ مرات</option><option value="5" selected>٥ مرات</option><option value="10">١٠ مرات</option><option value="999">لحد ما أوقّفه</option></select></label>
  <label>كرّر المقطع كله<select id="m4"><option value="1">مرة واحدة</option><option value="2" selected>مرتين</option><option value="3">٣ مرات</option><option value="5">٥ مرات</option><option value="999">لحد ما أوقّفه</option></select></label>
  <label>وقفة بعد كل آية عشان تردد<select id="m5"><option value="0">من غير وقفة</option><option value="0.5">وقفة قصيرة</option><option value="1" selected>وقفة متوسطة</option><option value="2">وقفة طويلة</option></select></label></div>
- <label class="ck"><input type="checkbox" id="m7"> أخفي الآيات عشان أختبر نفسي (اضغط الآية لتظهرها)</label>
+ <label class="ck"><input type="checkbox" id="m7"> أخفي الآيات عشان أختبر نفسي (اضغط الآية ضغطتين لتظهرها)</label>
  <button class="go" id="mgo">ابدأ الحفظ</button>
 </div>
 <div class="sheet" id="shS" hidden>
  <button class="tb x" data-x aria-label="إغلاق">✕</button>
  <h3>الإعدادات</h3>
  <div class="mf">
-  <label>التفسير<select id="s1"><option value="ar.muyassar">التفسير الميسر</option><option value="ar.jalalayn">تفسير الجلالين</option></select></label>
+  <label>التفسير<select id="s1"><option value="ar.muyassar">التفسير الميسر</option><option value="ar.jalalayn">تفسير الجلالين</option><optgroup label="ترجمات"><option value="en.sahih">English — Sahih International</option><option value="en.pickthall">English — Pickthall</option><option value="fr.hamidullah">Français — Hamidullah</option><option value="es.cortes">Español — Cortes</option><option value="de.aburida">Deutsch — Abu Rida</option><option value="tr.diyanet">Türkçe — Diyanet</option><option value="ur.jalandhry">اردو — جالندھری</option><option value="id.indonesian">Indonesia — Bahasa</option><option value="ru.kuliev">Русский — Кулиев</option><option value="bn.bengali">বাংলা — মুহিউদ্দীন খান</option></optgroup></select></label>
   <label>القارئ الافتراضي<select id="s2"></select></label>
  </div>
  <h3 style="margin-top:16px">التنزيلات</h3>
@@ -226,10 +417,10 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
  <div class="mf" style="margin-top:8px"><label>النطاق<select id="gk"><option value="s">سورة</option><option value="j">جزء</option><option value="a">المصحف كله</option></select></label><label id="gvl">&nbsp;<select id="gv"></select></label></div>
  <div class="dlg" style="margin-top:10px">
   <div class="dlb"><b>القراءة 🎧</b><span class="sub">الصوت بالقارئ المختار</span><button class="tb" data-g="a">⬇ نزّل</button><span class="sub" data-gs="a"></span><span class="sub" data-gc="a"></span><button class="tb" data-gd="a">حذف</button></div>
-  <div class="dlb"><b>الصفحات 📖</b><span class="sub">النص والخطوط وشكل الصفحة</span><button class="tb" data-g="p">⬇ نزّل</button><span class="sub" data-gs="p"></span><span class="sub" data-gc="p"></span><button class="tb" data-gd="p">حذف</button></div>
   <div class="dlb"><b>التفسير 📝</b><span class="sub">التفسير المختار فوق</span><button class="tb" data-g="t">⬇ نزّل</button><span class="sub" data-gs="t"></span><span class="sub" data-gc="t"></span><button class="tb" data-gd="t">حذف</button></div>
  </div>
  <div class="sub" id="gst" style="margin-top:8px"></div>
+ <button class="tb" id="hp2" style="margin-top:14px">شرح التطبيق</button>
  <button class="tb" id="gcx" hidden style="margin-top:6px">إيقاف التنزيل</button>
 </div>
 <div id="dr" hidden><div class="dp">
@@ -239,25 +430,150 @@ main{display:flex;flex-direction:column;min-height:0;min-width:0}
   <input id="d3" type="number" min="1" max="604" placeholder="رقم الصفحة (١ - ٦٠٤)">
   <input id="d4" placeholder="ابحث باسم السورة أو بجزء من آية"><ul id="dres" class="dres"></ul>
   <button class="tb" id="dbk">العلامات المرجعية</button></div></details>
- <details><summary>التفاسير والمعاني</summary><div class="dbd"><select id="d5" aria-label="التفسير"><option value="ar.muyassar">التفسير الميسر</option><option value="ar.jalalayn">تفسير الجلالين</option></select><button class="tb" id="dtf">إظهار / إخفاء التفسير مع الصفحة</button></div></details>
+ <details><summary>التفاسير والمعاني</summary><div class="dbd"><select id="d5" aria-label="التفسير"><option value="ar.muyassar">التفسير الميسر</option><option value="ar.jalalayn">تفسير الجلالين</option><optgroup label="ترجمات"><option value="en.sahih">English — Sahih International</option><option value="en.pickthall">English — Pickthall</option><option value="fr.hamidullah">Français — Hamidullah</option><option value="es.cortes">Español — Cortes</option><option value="de.aburida">Deutsch — Abu Rida</option><option value="tr.diyanet">Türkçe — Diyanet</option><option value="ur.jalandhry">اردو — جالندھری</option><option value="id.indonesian">Indonesia — Bahasa</option><option value="ru.kuliev">Русский — Кулиев</option><option value="bn.bengali">বাংলা — মুহিউদ্দীন খান</option></optgroup></select><button class="tb" id="dtf">إظهار / إخفاء التفسير مع الصفحة</button></div></details>
  <details><summary>التلاوة والتحفيظ</summary><div class="dbd"><button class="go" id="dhf">وضع الحفظ</button><select id="d6" aria-label="القارئ"></select><select id="dsl" aria-label="مؤقّت النوم"><option value="0">مؤقّت النوم: بدون</option><option value="15">يقف بعد ١٥ دقيقة</option><option value="30">يقف بعد ٣٠ دقيقة</option><option value="45">يقف بعد ٤٥ دقيقة</option><option value="60">يقف بعد ساعة</option></select></div></details>
- <details><summary>الخيارات</summary><div class="dbd"><div id="dth"></div><button class="tb" id="dst">الإعدادات</button></div></details>
+ <details><summary>وردي وحفظي</summary><div class="dbd"><button class="go" id="dwd" style="margin:0">وردي والختمة</button><button class="tb" id="dhv">مراجعة الحفظ <span id="dhn"></span></button></div></details>
+ <details><summary>الخيارات</summary><div class="dbd"><div id="dth"></div><button class="tb" id="dst">الإعدادات</button><button class="tb" id="dfb">اقتراح أو شكوى</button></div></details>
  <details><summary>التنزيلات</summary><div class="dbd"><button class="tb" id="ddl">حمّل الصفحة الحالية بدون نت</button><button class="tb" id="dda">تنزيل سور وأجزاء بدون نت</button></div></details>
+ <details><summary>المساعدة</summary><div class="dbd"><button class="go" id="dhp" style="margin:0">شرح التطبيق</button></div></details>
  <div class="dcp">© مطور البرنامج عبدالبديع مراد عبدالعظيم</div>
- <div class="dcp" style="margin-top:2px">رقم النسخة: ٧ ديسمبر ٢٠٢٦ - ب</div>
 </div></div>
 <div id="cr" hidden><div class="crb" role="dialog" aria-modal="true"><img src="logo.png" alt="" width="84" height="84"><h3 id="cr1"></h3><p id="cr2"></p><strong id="cr3"></strong><button id="cok">موافق</button></div></div>
+<div id="sl" hidden><div class="crb" role="dialog" aria-modal="true"><img src="logo.png" alt="" width="84" height="84"><h3 style="min-height:0;margin:8px 0 22px;font:700 22px/1.7 Cairo">انتهى مؤقّت النوم</h3><button id="sok">موافق</button></div></div>
+<div id="fb" hidden><div class="crb fbb" role="dialog" aria-modal="true">
+<div class="fbf"><h3>اقتراح أو شكوى</h3><p id="fbs">اكتب رسالتك واضغط واتساب، وهتفتح جاهزة تبعتها للمطوّر</p>
+<select id="fbt" aria-label="النوع"><option>اقتراح</option><option>شكوى</option><option>مشكلة في التطبيق</option></select>
+<textarea id="fbm" maxlength="1000" placeholder="اكتب رسالتك هنا..." aria-label="الرسالة"></textarea>
+<div class="fbr"><button id="fsd">إرسال</button></div>
+<div class="fbr"><button class="sec" id="fwa">واتساب</button><button class="sec" id="fem">إيميل</button><button class="sec" id="ftg">تيليجرام</button></div>
+<div class="fbr"><button class="sec" id="fcp">نسخ الرسالة</button><button class="sec" id="fcl">إغلاق</button></div></div>
+<div class="fbok"><svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="48"/><path d="M33 57 L49 73 L78 40"/></svg><h3>تم تجهيز رسالتك</h3><p>كمّل الإرسال من واتساب. شكرًا ليك.</p><div class="fbr" style="justify-content:center"><button id="fok" style="flex:none;padding:9px 38px!important">تمام</button></div></div>
+</div></div></div>
+<div class="sheet" id="shHp" hidden>
+ <button class="tb x" data-x aria-label="إغلاق">✕</button>
+ <h3>شرح التطبيق</h3>
+ <p class="hint">اضغط على أي عنوان يفتح الشرح بتاعه.</p>
+ <details open><summary>القراءة والتنقل</summary><div class="hb">
+  <ul><li>اسحب الصفحة يمين أو شمال، أو استخدم الأسهم ‹ › فوق، عشان تقلّب الصفحات.</li>
+  <li>من <b>☰</b> ثم <b>التصفح والبحث</b>: اختار سورة أو جزء، أو اكتب رقم صفحة، أو ابحث باسم السورة أو بجزء من آية، وتلاقي كمان <b>العلامات المرجعية</b>.</li>
+  <li><b>ضغطتين</b> على أي آية بتشغّلها. <b>ضغطة طويلة</b> عليها بتفتح قايمة: تفسير، تشغيل، نسخ، مشاركة، علامة، صورة، معنى كلمة، حفظتها.</li>
+  <li>للتكبير والتصغير: <b>انقر مرتين</b> على الصفحة (في مكان فاضي، مش على آية).</li>
+  <li>الصفحات نفسها (النص والخط) جوه تطبيق الأندرويد وبتشتغل من غير نت.</li>
+  <li>لإظهار رسالة الشكر: <b>اضغط مرتين</b> على اللوجو.</li></ul></div></details>
+ <details><summary>الصوت والقرّاء</summary><div class="hb">
+  <ul><li>زرار التشغيل بيشغّل من الآية الحالية، وبيكمّل ويقلّب الصفحات لوحده.</li>
+  <li>اختار القارئ من القايمة اللي تحت. أحمد النفيس صوته محتاج نت.</li>
+  <li>الصوت بيكمّل والشاشة مقفولة أو لما تخرج من التطبيق، وبيظهر إشعار فيه زرار تشغيل وإيقاف. لو سحبت التطبيق من قايمة التطبيقات الأخيرة الصوت بيقف.</li>
+   <li>لو النت ضعف أو الصوت علّق، التطبيق بيحاول يكمّل الآية لوحده قبل ما يوقف.</li>
+  <li><b>مؤقّت النوم</b>: ☰ ثم <b>التلاوة والتحفيظ</b>، وتختار بعد قد إيه الصوت يقف لوحده.</li></ul></div></details>
+ <details><summary>التفسير والترجمات ومعنى الكلمة</summary><div class="hb">
+  <ul><li>زرار <b>إظهار التفسير</b> بيفتح لوحة تحت. تختار منها الميسر أو الجلالين أو ترجمة بلغة تانية، وتكبّر الخط بـ أ+.</li>
+  <li><b>معنى كلمة</b>: ضغطة طويلة على الكلمة ثم "معنى كلمة". محتاج نت.</li></ul></div></details>
+ <details><summary>وضع الحفظ</summary><div class="hb">
+  <ul><li>دوس <b>حفظ</b> تحت (أو ☰ ثم <b>وضع الحفظ</b>)، واختار من أنهي سورة وآية لحد أنهي سورة وآية.</li>
+  <li>اختار تكرار كل آية، وتكرار المقطع كله، ووقفة بعد كل آية عشان تردد وراء الشيخ.</li>
+  <li><b>أخفي الآيات</b> عشان تختبر نفسك. اضغط الآية ضغطتين لتظهرها.</li>
+  <li>لو دوست إيقاف مؤقت بزرار التشغيل، الحفظ بيفضل شغّال وتكمّل بعدين. الإنهاء بيكون بزرار <b>إيقاف الحفظ</b>.</li></ul></div></details>
+ <details><summary>الورد والختمة</summary><div class="hb">
+   <p>فوق في نافذة <b>وردي والختمة</b> فيه زرار <b>تفعيل الورد اليومي</b> (شغّال أو مقفول). لو قفلته: كل حاجة في النافذة بتتخفي، والصفحات مبتتحسبش، وزرار ✓ قريتها بيختفي، والتذكير بيقف. بياناتك ما بتتمسحش، ولما ترجّعه كل حاجة بترجع زي ما كانت.</p>
+  <p>من ☰ ثم <b>وردي وحفظي</b> ثم <b>وردي والختمة</b>. اختار وردك اليومي من صفحة لحد جزء كامل، واختار <b>طريقة حساب الورد</b>:</p>
+  <ul><li><b>تلقائي (بالوقت):</b> الصفحة بتتحسب لما تفضل عليها ٨ ثواني، أو لما تسمعها بالتلاوة لحد آخر آية فيها.</li>
+  <li><b>بالزرار:</b> بيظهر زرار <b>✓ قريتها</b> في الشريط اللي تحت، وأنت اللي بتعلّم الصفحة لما تخلّصها. مفيش حساب بالوقت. ده الأنسب لو بتقرا سور قصيرة، أو بتقرا وانت مش على الصفحة.</li></ul>
+  <p>بيحسب لك: قريت كام النهارده، وتقدّمك في الختمة (٦٠٤ صفحة)، وعدد الأيام المتتالية اللي كمّلت فيها وردك. كل صفحة بتتحسب مرة واحدة في اليوم.</p>
+  <p>كل ده محفوظ على موبايلك. لو مسحت بيانات التطبيق أو حذفته، بيروح.</p></div></details>
+ <details><summary>التذكير والإشعارات</summary><div class="hb">
+  <ul><li>فعّل <b>ذكّرني بوردي كل يوم</b>، واختار الوقت، واقبل إذن الإشعارات. وبعدها دوس <b>جرّب الإشعار الآن</b> تتأكد إنه شغّال.</li>
+  <li>لو الإشعار ما ظهرش: إعدادات الموبايل ثم التطبيقات ثم تدبّر ثم الإشعارات، وتأكد إنها شغّالة.</li>
+  <li>لو التذكير أو الصوت بيتأخر أو بيقف على موبايلك (شاومي، أوبو، فيفو، سامسونج، هواوي): في إعدادات البطارية للتطبيق اختار <b>بدون قيود</b>.</li>
+  <li>لو قفلت التطبيق بـ "إيقاف إجباري" التذكير بيقف لحد ما تفتحه تاني. على أندرويد ١٣ وأحدث التذكير بيوصل غالبًا في ميعاده بالظبط، وعلى الأقدم ممكن يتأخر دقايق.</li></ul></div></details>
+ <details><summary>مراجعة الحفظ</summary><div class="hb">
+  <ul><li>ضغطة طويلة على أي آية ثم <b>حفظتها</b> بتعلّم الصفحة محفوظة.</li>
+  <li>بترجعلك للمراجعة بعد ١ و٣ و٧ و١٤ و٣٠ و٦٠ يوم.</li>
+  <li>☰ ثم <b>وردي وحفظي</b> ثم <b>مراجعة الحفظ</b>: <b>افتح</b> الصفحة، أو <b>✓ راجعتها</b> فتتأجل المراجعة الجاية، أو <b>نسيت</b> فترجع تراجعها من الأول.</li></ul></div></details>
+ <details><summary>القراءة بدون نت والتنزيلات</summary><div class="hb">
+  <ul><li>صفحات المصحف نفسها في تطبيق الأندرويد بتفتح من غير نت.</li>
+  <li>الصوت والتفسير محتاجين نت، إلا لو نزّلتهم قبل كده: ⚙ ثم <b>التنزيلات</b>، أو ☰ ثم <b>التنزيلات</b>.</li>
+  <li>الصوت اللي بتنزّله بيشتغل بنفس القارئ اللي نزّلت بيه بس. أحمد النفيس مش بيتنزّل.</li></ul></div></details>
+ <details><summary>صورة الآية والمشاركة</summary><div class="hb">
+  <ul><li>ضغطة طويلة على الآية ثم <b>صورة</b>: بتعمل صورة بإطار ذهبي واللوجو، وتبعتها من قايمة المشاركة.</li>
+  <li><b>مشاركة</b> بتبعت نص الآية، و<b>نسخ</b> بينسخه.</li></ul></div></details>
+ <details><summary>الوضع الليلي وحجم الصفحة</summary><div class="hb">
+  <ul><li>☰ ثم <b>الخيارات</b>: اختار فاتح أو ليلي.</li>
+  <li>لتكبير الصفحة أو تصغيرها: انقر مرتين عليها.</li></ul></div></details>
+ <details><summary>اللغة</summary><div class="hb">
+   <ul><li>☰ ثم <b>الخيارات</b>: اختار <b>العربية</b> أو <b>English</b>.</li>
+   <li>في وضع English القوايم واسم السورة والجزء ورقم الصفحة وأرقام الآيات كلها بتتحول للإنجليزي. نص الآيات نفسه بس بيفضل بالعربي.</li></ul></div></details>
+ <details><summary>لو حصلت مشكلة</summary><div class="hb">
+  <ul><li><b>الصوت وقف:</b> اتأكد من النت، وجرّب قارئ تاني.</li>
+   <li><b>الصوت بيقطع:</b> اتأكد من النت، واختار <b>بدون قيود</b> للتطبيق في إعدادات البطارية، أو نزّل الصوت قبلها من <b>التنزيلات</b>.</li>
+  <li><b>الصفحة ظهرت بالنص العادي:</b> معناها إن الخط ما اتحمّلش. ارجع للصفحة وانت على نت.</li>
+  <li><b>مفيش إشعار:</b> شوف "التذكير والإشعارات" فوق.</li>
+  <li><b>عندك اقتراح أو شكوى:</b> ☰ ثم <b>الخيارات</b> ثم <b>اقتراح أو شكوى</b>.</li></ul></div></details>
+</div>
+<div class="sheet" id="shW" hidden>
+ <button class="tb x" data-x aria-label="إغلاق">✕</button>
+ <h3>وردي والختمة</h3>
+ <div class="wsw"><span id="wsl">تفعيل الورد اليومي</span><button type="button" class="sw" id="wsw" role="switch" aria-checked="true" aria-labelledby="wsl"></button></div>
+ <div id="wBody">
+ <div id="wbd"></div>
+ <div class="mf"><label>وردي اليومي<select id="wg"><option value="1">صفحة واحدة</option><option value="2">صفحتين</option><option value="3">٣ صفحات</option><option value="5">٥ صفحات</option><option value="10">١٠ صفحات</option><option value="20">جزء كامل (٢٠ صفحة)</option></select></label></div>
+ <div class="mf" style="margin-top:10px"><label>طريقة حساب الورد<select id="wmd"><option value="auto">تلقائي (بالوقت)</option><option value="btn">بالزرار (أنا أعلّم)</option></select></label></div>
+ <div class="sub" id="wmn" style="margin:6px 0 0">في الطريقة التانية بيظهر زرار ✓ قريتها تحت، وأنت اللي بتعلّم الصفحة اللي خلّصتها. مناسب لو بتقرا سور قصيرة.</div>
+ <button class="go" id="wco">كمّل من آخر صفحة</button>
+ <h3 style="margin-top:16px">تذكير يومي</h3>
+ <label class="ck"><input type="checkbox" id="wrOn"> ذكّرني بوردي كل يوم</label>
+ <div class="mf" style="margin-top:8px"><label>الوقت<input type="time" id="wrT" value="20:00" style="border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px;color:var(--ink)"></label></div>
+ <div class="sub" id="wrN" style="margin-top:6px"></div>
+ <button class="tb" id="wrt" style="margin-top:8px" hidden>جرّب الإشعار الآن</button>
+ <h3 style="margin-top:16px">إشعارات تشجيعية</h3>
+ <div class="wsw"><span id="enl">رسائل بتشجّعك تدخل وتقرا</span><button type="button" class="sw" id="enSw" role="switch" aria-checked="false" aria-labelledby="enl"></button></div>
+ <div class="mf" style="margin-top:8px"><label>كل قد إيه<select id="enH"><option value="2">كل ساعتين</option><option value="3">كل ٣ ساعات</option><option value="4">كل ٤ ساعات</option><option value="6">كل ٦ ساعات</option><option value="8">كل ٨ ساعات</option><option value="12">كل ١٢ ساعة</option><option value="24">مرة في اليوم</option></select></label></div>
+ <div class="sub" id="enN" style="margin-top:6px"></div>
+ <button class="tb" id="wrs" style="margin-top:14px">إعادة ضبط الختمة</button>
+ </div>
+</div>
+<div class="sheet" id="shH" hidden>
+ <button class="tb x" data-x aria-label="إغلاق">✕</button>
+ <h3>مراجعة الحفظ</h3>
+ <div id="hbd"></div>
+</div>
+<div class="sheet" id="shI" hidden>
+ <button class="tb x" data-x aria-label="إغلاق">✕</button>
+ <h3>صورة الآية</h3>
+ <img id="shim" alt="صورة الآية">
+ <button class="go" id="shs">مشاركة</button>
+ <button class="tb" id="shd" style="width:100%;margin-top:8px">حفظ الصورة</button>
+</div>
+<div class="sheet" id="shK" hidden>
+ <button class="tb x" data-x aria-label="إغلاق">✕</button>
+ <h3>معنى الكلمة</h3>
+ <div class="wmain" id="wmn"></div>
+ <div class="mf" style="margin-top:6px"><label>لغة المعنى<select id="wlg"><option value="en">English</option><option value="ur">اردو</option><option value="id">Indonesia</option><option value="bn">বাংলা</option><option value="tr">Türkçe</option><option value="ru">Русский</option></select></label></div>
+ <div class="wgr" id="wgr"></div>
+ <div class="sub" style="margin-top:8px">المعنى كلمة بكلمة من quran.com، ومحتاج نت أول مرة لكل آية.</div>
+</div>
 <div id="zi" hidden></div>
 <div id="toast" hidden></div>
 <script>
+/* ===== استلام الاقتراحات والشكاوى =====
+   key: مفتاح Web3Forms (للإرسال المباشر على إيميلك + علامة الصح) من web3forms.com
+   واتساب: رقمك بصيغة دولية بدون + (مثال لمصر: 201012345678)
+   إيميل:  عنوانك   |   تيليجرام: اسم المستخدم بدون @
+   سيب الخانة فاضية لو مش عايز الوسيلة دي تظهر */
+const FB={key:'',wa:'201035014236',email:'',tg:''};
 const LOGO='data:image/png;base64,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';
 const LOGOS=LOGO;
 const API='https://api.alquran.cloud/v1';
 const $=id=>document.getElementById(id);
-const ar=n=>Number(n).toLocaleString('ar-EG');
-const strip=s=>s.replace(/^سُورَةُ\s|^سورة\s/,'');
+let FA=0;const ar=n=>Number(n).toLocaleString(!FA&&document.documentElement.lang==='en'?'en-US':'ar-EG');
+const SNM=['الفاتحة','البقرة','آل عمران','النساء','المائدة','الأنعام','الأعراف','الأنفال','التوبة','يونس','هود','يوسف','الرعد','إبراهيم','الحجر','النحل','الإسراء','الكهف','مريم','طه','الأنبياء','الحج','المؤمنون','النور','الفرقان','الشعراء','النمل','القصص','العنكبوت','الروم','لقمان','السجدة','الأحزاب','سبأ','فاطر','يس','الصافات','ص','الزمر','غافر','فصلت','الشورى','الزخرف','الدخان','الجاثية','الأحقاف','محمد','الفتح','الحجرات','ق','الذاريات','الطور','النجم','القمر','الرحمن','الواقعة','الحديد','المجادلة','الحشر','الممتحنة','الصف','الجمعة','المنافقون','التغابن','الطلاق','التحريم','الملك','القلم','الحاقة','المعارج','نوح','الجن','المزمل','المدثر','القيامة','الإنسان','المرسلات','النبأ','النازعات','عبس','التكوير','الانفطار','المطففين','الانشقاق','البروج','الطارق','الأعلى','الغاشية','الفجر','البلد','الشمس','الليل','الضحى','الشرح','التين','العلق','القدر','البينة','الزلزلة','العاديات','القارعة','التكاثر','العصر','الهمزة','الفيل','قريش','الماعون','الكوثر','الكافرون','النصر','المسد','الإخلاص','الفلق','الناس'];
+const norm0=x=>x.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'').replace(/[ٱأإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').trim();
+const kk0=x=>norm0(x).replace(/[اي\s]/g,'');const SNK={};SNM.forEach(n=>SNK[kk0(n)]=n);
+const strip0=s=>{const r=String(s||'').replace(/^\s*سُورَةُ\s|^\s*سورة\s/,'').trim();return SNK[kk0(r)]||r};const SNE={};
+const strip=s=>{const r=strip0(s);if(FA||document.documentElement.lang!=='en')return r;if(SNE[r])return SNE[r];try{const z=surahs.find(z=>strip0(z.name)===r);if(z&&z.englishName)return SNE[r]=z.englishName}catch(e){}return r};
 const norm=x=>x.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'').replace(/[ٱأإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').trim();
 const noAl=x=>x.replace(/(^|\s)ال/g,'$1');
+const sMatch=(z,f)=>{let q=norm(String(f||'')).replace(/\s+/g,' ').replace(/^(سوره|سورة)\s*/,'');if(!q)return true;const n=norm(strip0(z.name)),q2=noAl(q);return n.includes(q)||noAl(n).includes(q2)||String(z.number)===q||(/[a-z]/i.test(String(f))&&(z.englishName||'').toLowerCase().replace(/[^a-z0-9]/g,'').includes(String(f).toLowerCase().replace(/[^a-z0-9]/g,'')))};
 const DB=new Promise((res,rej)=>{const r=indexedDB.open('mushaf',1);r.onupgradeneeded=()=>{r.result.createObjectStore('kv');r.result.createObjectStore('audio')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
 const tx=(st,mode,fn)=>DB.then(db=>new Promise((res,rej)=>{const t=db.transaction(st,mode),q=fn(t.objectStore(st));t.oncomplete=()=>res(q&&q.result);t.onerror=t.onabort=()=>rej(t.error)}));
 const kvGet=k=>tx('kv','readonly',s=>s.get(k)).catch(()=>undefined);
@@ -268,8 +584,50 @@ const aGet=k=>tx('audio','readonly',s=>s.get(k)).catch(()=>undefined);
 const aSet=(k,v)=>tx('audio','readwrite',s=>s.put(v,k));
 const aDel=k=>tx('audio','readwrite',s=>s.delete(k)).catch(()=>{});
 const getJ=async(u,t=0)=>{try{const r=await fetch(u,{signal:AbortSignal.timeout?AbortSignal.timeout(15000):undefined});if(!r.ok)throw new Error('HTTP '+r.status+' '+u.replace(/^https?:\/\/[^/]+/,''));return await r.json()}catch(e){if(t<2){await new Promise(r=>setTimeout(r,700*(t+1)));return getJ(u,t+1)}throw e}};
+/* ---------- pages shipped inside the app (work with or without internet) ---------- */
+const BP='pages/';let BH=false,BM=0;
+const bx=(u,t)=>new Promise((res,rej)=>{try{const x=new XMLHttpRequest();x.open('GET',u);x.responseType=t||'json';x.timeout=15000;
+ x.onload=()=>{(x.status===200||(x.status===0&&x.response))&&x.response!=null?res(x.response):rej(new Error('bx '+x.status))};
+ x.onerror=x.ontimeout=()=>rej(new Error('bx'));x.send()}catch(e){rej(e)}});
+async function bget(u,t){if(!BH&&BM>=6)throw new Error('nobundle');try{const r=await bx(u,t);BH=true;return r}catch(e){if(!BH)BM++;throw e}}
+const BPC={};
+const bpage=n=>BPC[n]||(BPC[n]=bget(BP+'p'+n+'.json').then(d=>({t:d.t.map(x=>({id:x[0],s:x[1],a:x[2],j:x[3],t:x[4]})),l:d.l.map(l=>l.map(w=>({s:w[0],a:w[1],p:w[2],e:!!w[3],t:w[4],c:w[5]})))})).catch(()=>{delete BPC[n];return null}));
+/* أحمد النفيس: ملف صوت لكل سورة + توقيت كل آية (nufais.json جنب index.html) */
+let nfE=0,nfCur=null,nfLoopOn=false,NF=null,NFP=null;
+const isNF=rv=>String(rv||'').startsWith('nf:');
+const NFU=s=>'https://audio-cdn.tarteel.ai/quran/surah/alnufais/murattal/mp3/'+String(s).padStart(3,'0')+'.mp3';
+function nfLoad(){return NFP||(NFP=bx('nufais.json','json').then(d=>{NF=d;return d}).catch(e=>{NFP=null;throw e}))}
+function nfX(o){const t=NF&&NF[o.s+':'+o.a];if(t){o.u=NFU(o.s);o.f=t[0];o.e=t[1]}return o}
+const fillU=(a,n,rv)=>isNF(rv)?nfLoad().then(()=>{a.forEach(o=>nfX(o));return a}).catch(()=>a):!navigator.onLine?Promise.resolve(a):getJ(`${API}/page/${n}/${rv}`).then(r=>{const m={};r.data.ayahs.forEach(x=>m[x.number]=x.audio);a.forEach(x=>{if(!x.u&&m[x.id])x.u=m[x.id]});return a}).catch(()=>a);
+/* re-fetch missing audio links (page was opened offline, net is back now) */
+const fillBusy=new WeakSet();
+function refill(a){
+ if(!a||!a.length||!a.some(x=>!x.u)||!navigator.onLine)return Promise.resolve(a);
+ if(fillBusy.has(a)&&a.w)return a.w;
+ fillBusy.add(a);
+ const p=fillU(a,cur,$('rec').value).then(r=>{fillBusy.delete(a);return r},e=>{fillBusy.delete(a);throw e});
+ try{Object.defineProperty(a,'w',{value:p,enumerable:false,writable:true,configurable:true})}catch(e){}
+ return p}
+function mkA(b,n,rv){
+ const ed=rv.startsWith('ed:'),p3=x=>String(x).padStart(3,'0');
+ const a=b.t.map(x=>({id:x.id,s:x.s,a:x.a,j:x.j,t:x.t,u:ed?`https://everyayah.com/data/${rv.slice(3)}/${p3(x.s)}${p3(x.a)}.mp3`:''}));
+ if(!ed)Object.defineProperty(a,'w',{value:fillU(a,n,rv),enumerable:false,writable:true,configurable:true});
+ return a;
+}
 const toast=t=>{const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>e.hidden=true,1900)};
 const audio=new Audio(),pre=new Audio();pre.preload='auto';
+/* silent keep-alive: keeps the page/audio session alive in background during gaps and page loads */
+const KA=(()=>{try{const sr=8000,n=sr*12,b=new Uint8Array(44+n),v=new DataView(b.buffer),w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i))};
+ w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,'data');v.setUint32(40,n,true);
+ for(let i=0;i<n;i++)b[44+i]=128+(i&1);
+ const a=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));a.loop=true;a.volume=.02;return a}catch(e){return null}})();
+const kaSet=b=>{if(!KA)return;try{if(b){if(KA.paused)KA.play().catch(()=>{})}else KA.pause()}catch(e){}};
+/* timers that are not throttled when the screen is off */
+const TW=(()=>{try{const w=new Worker(URL.createObjectURL(new Blob(['onmessage=e=>setTimeout(()=>postMessage(e.data.id),e.data.ms)'],{type:'text/javascript'}))),cb={};let n=0;
+ w.onmessage=e=>{const f=cb[e.data];delete cb[e.data];f&&f()};return(ms,f)=>{const id=++n;cb[id]=f;w.postMessage({id,ms})}}catch(e){return(ms,f)=>setTimeout(f,ms)}})();
+const lb=new Map();
+const lbPut=(k,b)=>{if(lb.has(k))return lb.get(k);const u=URL.createObjectURL(b);lb.set(k,u);while(lb.size>8){const o=lb.keys().next().value;URL.revokeObjectURL(lb.get(o));lb.delete(o)}return u};
+const lbGet=k=>{if(!lb.has(k))return null;const u=lb.get(k);lb.delete(k);lb.set(k,u);return u};
 let zm=1,pz=null,pinched=false,taEd='ar.muyassar',slideDir=0,dg=null,dragged=false,fontName=null,flow=false,lines=null,surahs=[],cur=0,ayahs=[],idx=0,fs=30,tafOn=false,hide=false,local=false,mem=null,objUrl='',tok=0,loaded='',tab='s',resHtml='',saved={},bms=[],lpd=false,lp=0;
 const cache={},tafC={},dl=new Set();
 try{saved=JSON.parse(localStorage.getItem('tdb')||'{}');bms=JSON.parse(localStorage.getItem('tdb_bm')||'[]')}catch(e){}
@@ -279,8 +637,7 @@ const saveBm=()=>{try{localStorage.setItem('tdb_bm',JSON.stringify(bms))}catch(e
 /* ---------- list / navigation ---------- */
 let aHtml='',QI=null,qT=0;
 async function qIndex(){
- if(QI)return QI;let d=await kvGet('quran-simple');
- if(!d){d=(await getJ(`${API}/quran/quran-simple`)).data.surahs.map(z=>z.ayahs.map(a=>[a.numberInSurah,a.text]));kvSet('quran-simple',d)}
+ if(QI)return QI;let d=await kvGet('quran-simple'); if(!d){try{d=await bget(BP+'qsimple.json')}catch(e){d=null}} if(!d){d=(await getJ(`${API}/quran/quran-simple`)).data.surahs.map(z=>z.ayahs.map(a=>[a.numberInSurah,a.text]));kvSet('quran-simple',d)}
  const bs=/^بسم الله الرحمن الرحيم\s+/;
  QI=d.map((z,i)=>z.map(([n,t])=>{if(n===1&&i>0){const w=t.split(/\s+/);if(norm(w.slice(0,4).join(' '))==='بسم الله الرحمن الرحيم')t=w.slice(4).join(' ')};return{s:i+1,a:n,t,n:norm(t)}}));return QI;
 }
@@ -300,7 +657,7 @@ function renderList(f=''){
  if(tab==='j'){L.innerHTML=Array.from({length:30},(_,k)=>`<li><button data-j="${k+1}"><span class="num">${ar(k+1)}</span><span class="nm">الجزء ${ar(k+1)}</span></button></li>`).join('');return}
  if(tab==='b'){L.innerHTML=bms.length?bms.map((b,k)=>`<li><button data-b="${k}"><span class="num">${ar(b.a)}</span><span><div class="nm">${strip(surahs[b.s-1].name)}</div><div class="sub">آية ${ar(b.a)} · صفحة ${ar(b.p)}</div></span></button></li>`).join(''):'<li class="msg" style="margin:30px 10px">مفيش علامات لسه. اضغط ضغطة طويلة على أي آية واختار "علامة".</li>';return}
  const q=norm(f),q2=noAl(q),e=f.trim().toLowerCase(),cs=ayahs[0]&&ayahs[0].s;
- L.innerHTML=surahs.filter(s=>{if(!q)return true;const n=norm(s.name);return n.startsWith(q)||noAl(n).startsWith(q2)||s.englishName.toLowerCase().includes(e)||String(s.number)===f.trim()})
+ L.innerHTML=surahs.filter(s=>sMatch(s,f))
   .map(s=>`<li class="${s.number===cs?'on':''}"><button data-n="${s.number}"><span class="num">${ar(s.number)}</span><span><div class="nm">${strip(s.name)}</div><div class="sub">${s.revelationType==='Meccan'?'مكية':'مدنية'} · ${ar(s.numberOfAyahs)} آية</div></span></button></li>`).join('')+aHtml
   ||'<li class="msg" style="margin:30px 10px">مفيش نتيجة. جرّب كلمة تانية.</li>';
 }
@@ -326,11 +683,13 @@ async function fetchPage(n,rv){
  const p=x=>String(x).padStart(3,'0'),ed=rv.startsWith('ed:');
  const d=(await getJ(`${API}/page/${n}/quran-uthmani`)).data;
  let au=null;
- if(!ed)try{au=(await getJ(`${API}/page/${n}/${rv}`)).data.ayahs}catch(e){}
- return d.ayahs.map((a,k)=>{
+ if(!ed&&!isNF(rv))try{au=(await getJ(`${API}/page/${n}/${rv}`)).data.ayahs}catch(e){}
+ const res=d.ayahs.map((a,k)=>{
   const s=a.surah&&a.surah.number?a.surah.number:surahOf(a.number),i=a.numberInSurah;
   return{id:a.number,s,a:i,j:a.juz||juzOf(n),t:a.text,u:ed?`https://everyayah.com/data/${rv.slice(3)}/${p(s)}${p(i)}.mp3`:(au&&au[k]&&au[k].audio)||''};
  });
+ if(isNF(rv)){try{await nfLoad();res.forEach(o=>nfX(o))}catch(e){}}
+ return res;
 }
 async function getTaf(n){
  const kk=taEd==='ar.muyassar'?'taf:'+n:'taf:'+taEd+':'+n;let t=await kvGet(kk);
@@ -338,6 +697,7 @@ async function getTaf(n){
  return t;
 }
 async function getLines(n){
+ {const b=await bpage(n);if(b&&b.l.length)return b.l}
  let L=await kvGet('ln2:'+n);
  if(!L){
   const d=await getJ(`https://api.quran.com/api/v4/verses/by_page/${n}?words=true&word_fields=text_uthmani,code_v1,line_number&per_page=50`);
@@ -352,9 +712,10 @@ const JZ=['الأول','الثاني','الثالث','الرابع','الخام�
 async function loadFont(n){
  const name='p'+n;
  if([...document.fonts].some(f=>f.family===name&&f.status==='loaded'))return name;
- let buf=await kvGet('font:'+n);
- if(!buf){
-  const r=await fetch(`https://verses.quran.com/fonts/quran/hafs/v1/woff2/p${n}.woff2`,{signal:AbortSignal.timeout?AbortSignal.timeout(9000):undefined});
+ let buf=null;try{buf=await bget(BP+'fonts/p'+n+'.woff2','arraybuffer')}catch(e){}
+  if(!buf)buf=await kvGet('font:'+n);
+  if(!buf){
+   const r=await fetch(`https://verses.quran.com/fonts/quran/hafs/v1/woff2/p${n}.woff2`,{signal:AbortSignal.timeout?AbortSignal.timeout(9000):undefined});
   if(!r.ok)throw new Error('font '+r.status);
   buf=await r.arrayBuffer();kvSet('font:'+n,buf);
  }
@@ -382,11 +743,11 @@ async function loadTaf(){
 let pfK='',openRetry=0;
 async function prefetch(n){
  if(n>604)return;const rv=$('rec').value,key=n+'|'+rv;if(pfK===key)return;pfK=key;
- try{if(!cache[key]&&!(await kvGet('dl:'+key)))cache[key]=await fetchPage(n,rv);{const pd=cache[key];if(pd)[0,1].forEach(k=>pd[k]&&pd[k].u&&srcFor(pd[k].u))}const L=await getLines(n);if(L.every(l=>l.every(w=>w.c)))await loadFont(n)}catch(e){pfK=''}
+ try{if(!cache[key]&&!(await kvGet('dl:'+key))){const b=await bpage(n);cache[key]=b&&b.t.length?mkA(b,n,rv):await fetchPage(n,rv)}{const pd=cache[key];if(pd)[0,1].forEach(k=>pd[k]&&pd[k].u&&!isNF(rv)&&srcFor(pd[k].u))}const L=await getLines(n);if(L.every(l=>l.every(w=>w.c)))await loadFont(n)}catch(e){pfK=''}
 }
 let qBusy=false;
 async function bgQuran(){
- if(qBusy||!navigator.onLine)return;qBusy=true;
+ if(qBusy||!navigator.onLine||BH)return;qBusy=true;
  try{
   if(await kvGet('qtext'))return;
   const sr=(await getJ(`${API}/quran/quran-uthmani`)).data.surahs,pg=Array.from({length:604},()=>[]);
@@ -396,43 +757,51 @@ async function bgQuran(){
 }
 async function open(n,f,play,keep){
  n=Math.max(1,Math.min(604,Math.round(+n)||1));
- audio.pause();setPP(false);if(!keep){mem=null;hide=false;memBtn()}$('menu').hidden=true;$('app').classList.remove('welc');
+ const k0=n+'|'+$('rec').value,fast=!!(play&&!keep&&f===undefined&&cache[k0]&&cache[k0].length);
+ if(!fast){audio.pause();setPP(false,play||keep)}if(!keep){mem=null;hide=false;memBtn()}$('menu').hidden=true;$('app').classList.remove('welc');
  cur=n;idx=0;loaded='';tok++;
+ if(fast){local=false;ayahs=cache[k0];playAt(0)}
  $('app').classList.add('reading');$('pg').value=n;$('sub').textContent='صفحة '+ar(n);
  $('reader').innerHTML='<div class="msg">بنحمّل الصفحة…</div>';
  const rv=$('rec').value,key=n+'|'+rv;
- try{
-  const rec=await kvGet('dl:'+key);local=!!rec;
-  if(!rec&&!cache[key]){
-   try{if(!navigator.onLine)throw new Error('offline');cache[key]=await fetchPage(n,rv)}
-   catch(e0){let t=await kvGet('pgt:'+n);if(!t){const q=await kvGet('qtext');t=q&&q[n-1]}if(!t)throw e0;cache[key]=t;toast('الصفحة بالنص العادي. نزّلها من التنزيلات للشكل الكامل والصوت.')}
+  const fp=loadFont(n).catch(()=>null);
+  try{
+   const rec=await kvGet('dl:'+key);if(!fast)local=!!rec;
+   if(!rec&&!cache[key]){
+    const bb=await bpage(n);if(bb&&bb.t.length)cache[key]=mkA(bb,n,rv);
+   }
+   if(!rec&&!cache[key]){
+    try{if(!navigator.onLine)throw new Error('offline');cache[key]=await fetchPage(n,rv)}
+   catch(e0){let t=await kvGet('pgt:'+n);if(!t){const q=await kvGet('qtext');t=q&&q[n-1]}if(!t)throw e0;cache[key]=t;toast('الصفحة بالنص العادي لأن النت مقطوع.')}
   }
-  ayahs=rec||cache[key];let early=false;if(play&&!keep&&f===undefined&&ayahs.length){early=true;playAt(0)}
+  if(!fast)ayahs=rec||cache[key];let early=fast;if(!fast&&play&&!keep&&f===undefined&&ayahs.length){early=true;playAt(0)}
   lines=null;fontName=null;try{lines=await getLines(n)}catch(e){}
-  if(lines&&lines.every(l=>l.every(w=>w.c)))try{fontName=await loadFont(n)}catch(e){fontName=null}
+  if(lines&&lines.every(l=>l.every(w=>w.c)))fontName=await fp;
   if(f&&f.idx!==undefined)idx=Math.min(f.idx,ayahs.length-1);
   else if(f){const k=ayahs.findIndex(x=>x.s===f.s&&x.a===f.a);if(k>=0)idx=k}
   draw();head();save();dlBtn();renderList($('q').value);
   if(f&&f.s){mark(true)}else{mark(false);$('reader').scrollTop=0}
-  openRetry=0;if(tafOn){tpLayout();renderTP(true);if(!tafC[cur])loadTaf()}
+  openRetry=0;if(BH)[n+1,n+2,n-1].forEach(k=>{if(k>=1&&k<=604){bpage(k);loadFont(k).catch(()=>{})}});if(tafOn){tpLayout();renderTP(true);if(!tafC[cur])loadTaf()}
   if(play&&!early)playAt(idx);
  }catch(e){ayahs=[];dlBtn();if(play&&++openRetry<=3)setTimeout(()=>{if(cur===n)open(n,f,play,keep)},2500);else openRetry=0;$('reader').innerHTML=`<div class="msg">${navigator.onLine?'حصلت مشكلة في تحميل الصفحة.':'مفيش نت، والصفحة دي مش محمّلة على الجهاز.'}<br><small dir="ltr">${String(e&&e.message||e).replace(/</g,'&lt;')}</small><br><br><button class="tb" onclick="open(${n})">جرّب تاني</button></div>`}
 }
-function head(){const x=ayahs[0];if(!x)return;$('title').textContent=strip(surahs[x.s-1].name);$('sub').textContent=`الجزء ${ar(x.j)} · صفحة ${ar(cur)}`}
-function draw(){
+function head(){const x=ayahs[0];if(!x)return;$('title').textContent=strip(surahs[x.s-1].name);$('sub').textContent=`الجزء ${ar(x.j)} · صفحة ${ar(cur)}`;wTrack()}
+function draw(){FA=document.documentElement.lang==='en'?0:1;try{return draw0()}finally{FA=0}}
+function draw0(){
  const x0=ayahs[0],sr0=surahs[x0.s-1],km={};
  ayahs.forEach((x,k)=>km[x.s+':'+x.a]=k);
  const glyph=!!(fontName&&lines&&lines.every(l=>l.every(w=>w.c)));
  const bk=i=>bms.some(m=>m.id===ayahs[i].id)?' bk':'';
- const banner=sr=>`<div class="ban"><span>${ar(sr.numberOfAyahs)} آية</span><b>${strip(sr.name)}</b><span>${sr.revelationType==='Meccan'?'مكية':'مدنية'}</span></div>`;
+ const isEN=document.documentElement.lang==='en';
+ const banner=sr=>isEN?`<div class="ban"><span>${sr.numberOfAyahs} ${sr.numberOfAyahs===1?'ayah':'ayahs'}</span><b>${strip(sr.name)}</b><span>${sr.revelationType==='Meccan'?'Meccan':'Medinan'}</span></div>`:`<div class="ban"><span>${ar(sr.numberOfAyahs)} آية</span><b>${strip(sr.name)}</b><span>${sr.revelationType==='Meccan'?'مكية':'مدنية'}</span></div>`;
  const BSM='بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ';
- let h='';
+ let h='';const wc={};
  if(!flow&&lines&&lines.length&&lines.every(l=>l.every(w=>km[w.s+':'+w.a]!==undefined))){
   lines.forEach(l=>{
    const f=l[0],la=l[l.length-1];
    if(f.a===1&&f.p===1){h+=banner(surahs[f.s-1]);if(f.s!==1&&f.s!==9)h+=`<div class="bsm">${BSM}</div>`}
    const c=cur===1||(la.e&&la.a===surahs[la.s-1].numberOfAyahs);
-   h+=`<div class="ln${c?' c':''}">`+l.map(w=>{const i=km[w.s+':'+w.a];return glyph?`<span class="w${bk(i)}" data-i="${i}">${w.c}</span>`:w.e?`<span class="w mk${bk(i)}" data-i="${i}">${ar(w.a)}</span>`:`<span class="w${bk(i)}" data-i="${i}">${w.t}</span>`}).join('')+'</div>';
+   h+=`<div class="ln${c?' c':''}">`+l.map(w=>{const i=km[w.s+':'+w.a],q=w.e?-1:(wc[i]=(wc[i]||0)+1)-1;return glyph&&!(isEN&&w.e)?`<span class="w${bk(i)}" data-i="${i}" data-k="${q}">${w.c}</span>`:w.e?`<span class="w mk${bk(i)}" data-i="${i}" data-k="${q}">${ar(w.a)}</span>`:`<span class="w${bk(i)}" data-i="${i}" data-k="${q}">${w.t}</span>`}).join('')+'</div>';
   });
  }else{
   h='<p class="fl">'+ayahs.map((x,k)=>{
@@ -443,7 +812,7 @@ function draw(){
  }
  const tf='';
  const srl=surahs[ayahs[ayahs.length-1].s-1];
- $('reader').innerHTML=`<div class="mp${glyph?' g':''}" style="--qf:${fontName||'serif'}"><div class="pi"><div class="mh"><span>${JZ[x0.j-1]?'الجزء '+JZ[x0.j-1]:''}</span><span>${strip(srl.name)}</span></div>${h}<div class="pn">${ar(cur)}</div></div></div>${tf}`;
+ $('reader').innerHTML=`<div class="mp${glyph?' g':''}" style="--qf:${fontName||'serif'}"><div class="pi"><div class="mh"><span>${isEN?'Juz '+x0.j:(JZ[x0.j-1]?'الجزء '+JZ[x0.j-1]:'')}</span><span>${strip(srl.name)}</span></div>${h}<div class="pn">${ar(cur)}</div></div></div>${tf}`;
  $('reader').classList.toggle('hid',hide);applyZ();
  
  if(!flow&&$('reader').querySelector('.ln')&&fit()<(glyph?12:15)){flow=true;toast('الشاشة ضيّقة، اتعرضت الصفحة بتنسيق مريح');draw();return}
@@ -463,7 +832,8 @@ function mark(sc=true){
  $('pf').style.width=ayahs.length?((idx+1)/ayahs.length*100)+'%':'0';
  $('pos').textContent=mem?`حفظ · جولة ${ar(mem.round)}${mem.rng>=999?'':'/'+ar(mem.rng)} · ${ar(mem.si+1)}/${ar(mem.seq.length)}`:(x?`آية ${ar(x.a)} · ${ar(idx+1)}/${ar(ayahs.length)}`:'');
 }
-const THM='<div class="thm"><button data-th="light" aria-label="فاتح">☀ فاتح</button><button data-th="dark" aria-label="ليلي">🌙 ليلي</button></div>';
+const LGB='<div class="thm lgb noTr"><button data-lg="ar">العربية</button><button data-lg="en">English</button></div>';
+const THM='<div class="thm"><button data-th="light" aria-label="فاتح">☀ فاتح</button><button data-th="dark" aria-label="ليلي">🌙 ليلي</button></div>'+LGB;
 const markTh=()=>{const t=localStorage.getItem('tdb_th')||'light';document.querySelectorAll('.thm button').forEach(b=>b.classList.toggle('on',b.dataset.th===t))};
 const setTheme=t=>{if(t!=='dark')t='light';try{localStorage.setItem('tdb_th',t)}catch(e){}document.documentElement.dataset.theme=t;markTh()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(b)setTheme(b.dataset.th)});
@@ -475,34 +845,81 @@ function welcome(){
 }
 
 /* ---------- playback + memorization ---------- */
-function setPP(on){$('pp').innerHTML=on?'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>':'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';$('pp').setAttribute('aria-label',on?'إيقاف مؤقت':'شغّل')}
+/* native Android bridge (APK): window.AndroidMedia is injected by the app, native calls nativeMediaCmd back */
+let nmK='',nmP=false;
+function batAsk(force){try{const b=window.AndroidMedia;if(!b||!b.batteryOk||!b.batteryAsk||b.batteryOk())return;
+ if(!force&&localStorage.getItem('tdb_bat'))return;localStorage.setItem('tdb_bat','1');
+ toast('اختار "السماح" عشان الصوت والتذكير يفضلوا شغّالين والتطبيق مقفول');setTimeout(()=>b.batteryAsk(),1600)}catch(e){}}
+function nativeMedia(p){try{const b=window.AndroidMedia;if(!b||!b.update)return;if(p===undefined)p=nmP;else nmP=p;
+ const x=ayahs[idx];if(!x)return;const t=TR('سورة '+strip(surahs[x.s-1].name)),a=$('rec').selectedOptions[0].text,k=t+'|'+a+'|'+p;
+ if(k===nmK)return;nmK=k;b.update(t,a,!!p)}catch(e){}}
+window.nativeMediaCmd=c=>{try{const paused=mem?(mem.paused||(audio.paused&&!audio.ended)):audio.paused;
+ if(c==='toggle'||(c==='play'&&paused)||(c==='pause'&&!paused))$('pp').click()}catch(e){}};
+function setPP(on,soft){kaSet(on||soft);if(on||!soft)nativeMedia(!!on);try{if('mediaSession' in navigator&&(on||!soft))navigator.mediaSession.playbackState=on?'playing':'paused'}catch(e){}
+ $('pp').innerHTML=on?'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>':'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';$('pp').setAttribute('aria-label',on?'إيقاف مؤقت':'شغّل')}
 const bl=new Map();
-async function srcFor(u){if(bl.has(u))return bl.get(u);try{const r=await fetch(u);if(!r.ok)throw 0;const o=URL.createObjectURL(await r.blob());bl.set(u,o);while(bl.size>10){const k=bl.keys().next().value;URL.revokeObjectURL(bl.get(k));bl.delete(k)}return o}catch(e){return u}}
+const srcSync=u=>{if(!bl.has(u))return null;const o=bl.get(u);bl.delete(u);bl.set(u,o);return o};
+const blF=new Map();
+async function srcFor(u){const h=srcSync(u);if(h)return h;
+ let p=blF.get(u);
+ if(!p){p=(async()=>{try{const r=await fetch(u);if(!r.ok)throw 0;const o=URL.createObjectURL(await r.blob());bl.set(u,o);while(bl.size>14){const k=bl.keys().next().value;URL.revokeObjectURL(bl.get(k));bl.delete(k)}return o}catch(e){return u}finally{blF.delete(u)}})();blF.set(u,p)}
+ return Promise.race([p,new Promise(r=>TW(2500,()=>r(u)))])}
+function nfTick(){if(!nfE||audio.paused||audio.seeking)return;if(audio.currentTime>=nfE-0.05){nfE=0;if(mem)audio.pause();audio.onended&&audio.onended()}}
+function nfLoop(){if(nfLoopOn)return;nfLoopOn=true;(function st(){nfTick();if(nfE&&!audio.paused)TW(60,st);else nfLoopOn=false})()}
+audio.addEventListener('timeupdate',nfTick);audio.addEventListener('playing',()=>{if(nfE)nfLoop()});
+async function nfPlay(my,x){
+ try{await nfLoad()}catch(e){}
+ if(my!==tok)return;
+ if(x.f==null)nfX(x);
+ if(!x.u||x.f==null){setPP(false);toast('توقيت صوت النفيس مش متاح');return}
+ if(!navigator.onLine&&audio.src!==x.u){setPP(false);toast('صوت أحمد النفيس محتاج نت');return}
+ nfCur=x;loaded=cur+':'+idx;nfE=0;
+ audio.playbackRate=+$('sp').value;
+ const from=x.f/1000,go=()=>{if(my!==tok)return;try{if(Math.abs(audio.currentTime-from)>0.4)audio.currentTime=from}catch(e){}nfE=x.e/1000;if(!audio.paused)nfLoop()};
+ if(audio.src!==x.u||audio.error){audio.src=x.u;audio.addEventListener('loadedmetadata',go,{once:true})}else go();
+ mediaInfo();nativeMedia();
+ if(mem&&mem.paused){setPP(false);mark();save();return}
+ audio.play().then(()=>setPP(true)).catch(()=>setPP(false));
+ mark();save();
+}
 async function playAt(i){
  if(!ayahs.length)return;
  idx=Math.max(0,Math.min(i,ayahs.length-1));
  const my=++tok,it=mem&&mem.seq[mem.si];let src=it&&it.u?it.u:ayahs[idx].u;
- if(local){const b=await aGet(src);if(b){const u=URL.createObjectURL(b);if(objUrl)URL.revokeObjectURL(objUrl);objUrl=u;src=u}}
- if(!local&&src)src=await srcFor(src);
+ if(isNF($('rec').value))return nfPlay(my,it||ayahs[idx]);
+ nfE=0;
+  if(!src){try{if(ayahs.w)await ayahs.w}catch(e){}if(my!==tok)return;src=it&&it.u?it.u:ayahs[idx].u}
+ if(!src&&navigator.onLine){try{await refill(ayahs)}catch(e){}if(my!==tok)return;src=it&&it.u?it.u:ayahs[idx].u}
+ if(local){let u=lbGet(src);if(!u){const b=await aGet(src);if(b)u=lbPut(src,b)}if(u)src=u}
+ if(!local&&src)src=srcSync(src)||await srcFor(src);
  if(my!==tok)return;
  if(!src){setPP(false);toast('الصوت مش متاح للصفحة دي دلوقتي');return}
- loaded=cur+':'+idx;audio.src=src;audio.playbackRate=+$('sp').value;
+ loaded=cur+':'+idx;audio.src=src;audio.playbackRate=+$('sp').value;mediaInfo();nativeMedia();
   if(mem&&mem.paused){setPP(false);mark();save();return}
  audio.play().then(()=>setPP(true)).catch(()=>setPP(false));
  if(idx>=ayahs.length-4)prefetch(cur+1);
- if(!local)[1,2].forEach(d=>{const n=mem?mem.seq[mem.si+d]:ayahs[idx+d];if(n&&n.u)srcFor(n.u)});
+ [1,2,3].forEach(d=>{const n=mem?mem.seq[mem.si+d]:ayahs[idx+d];if(!n||!n.u)return;if(!local)srcFor(n.u);else if(!lb.has(n.u))aGet(n.u).then(b=>{if(b)lbPut(n.u,b)}).catch(()=>{})});
  mark();save();mediaInfo();
 }
-audio.onended=()=>{
+audio.onended=()=>{nfE=0;
  if(mem){
-  const g=mem.gap*(audio.duration||3)*1000/(+$('sp').value||1);
-  setTimeout(()=>{if(!mem)return;if(mem.paused){mem.pend=true;return}memNext()},g);return;
+  const g=mem.gap*((isNF($('rec').value)&&nfCur?(nfCur.e-nfCur.f)/1000:audio.duration)||3)*1000/(+$('sp').value||1);
+  TW(g,()=>{if(!mem)return;if(mem.paused){mem.pend=true;return}memNext()});return;
  }
- if(idx<ayahs.length-1)playAt(idx+1);
- else if(cur<604)open(cur+1,undefined,true);
- else setPP(false);
+ if(lisP!==cur){lisP=cur;lis=0}lis++;
+  if(idx<ayahs.length-1)playAt(idx+1);
+  else{if(W.mode!=='btn'&&lis>=Math.ceil(ayahs.length/2))wMark(cur);if(cur<604)open(cur+1,undefined,true);else setPP(false)}
 };
-audio.onerror=()=>{setPP(false);$('pos').textContent='الصوت مش شغال، اتأكد من النت'};
+let aeR=0,wTk=0;
+audio.addEventListener('playing',()=>{aeR=0;wTk++});
+audio.addEventListener('pause',()=>{wTk++});
+audio.addEventListener('ended',()=>{wTk++});
+function aRetry(){const s=audio.src,t=audio.currentTime||0;
+ if(s&&aeR<3&&!(mem&&mem.paused)&&!audio.ended){aeR++;const n=aeR;TW(900*n,()=>{if(audio.src!==s)return;audio.addEventListener('loadedmetadata',()=>{try{if(t>0.3&&!nfE)audio.currentTime=t}catch(e){}},{once:true});audio.src=s;audio.playbackRate=+$('sp').value;audio.play().then(()=>setPP(true)).catch(()=>{})});return true}
+ return false}
+audio.onerror=()=>{if(aRetry())return;aeR=0;setPP(false);$('pos').textContent='الصوت مش شغال، اتأكد من النت'};
+/* لو الصوت علّق في التحميل أكتر من ٨ ثواني: أعد تحميل نفس الآية من نفس المكان */
+audio.addEventListener('waiting',()=>{const k=++wTk;TW(8000,()=>{if(k===wTk&&!audio.paused&&audio.readyState<3)aRetry()})});
 function memNext(){
  if(!mem)return;if(mem.ao){memGo();return}mem.si++;
  if(mem.si>=mem.seq.length){if(mem.round<mem.rng){mem.round++;mem.si=0}else{stopMem();return}}
@@ -528,12 +945,13 @@ $('mgo').onclick=async()=>{
  if(A[0]>B[0]||(A[0]===B[0]&&A[1]>B[1]))[A,B]=[B,A];
  const bt=$('mgo');bt.disabled=true;bt.textContent='بنجهّز المقطع…';
  try{
-  const rv=$('rec').value,ed=rv.startsWith('ed:'),items=[],p3=x=>String(x).padStart(3,'0');
+  const rv=$('rec').value,ed=rv.startsWith('ed:')||isNF(rv),items=[],p3=x=>String(x).padStart(3,'0');
   for(let z=A[0];z<=B[0];z++){
    const d=(await getJ(`${API}/surah/${z}/editions/quran-uthmani${ed?'':','+rv}`)).data;
    d[0].ayahs.forEach((x,k)=>{const a=x.numberInSurah;if((z===A[0]&&a<A[1])||(z===B[0]&&a>B[1]))return;
-    items.push({s:z,a,pg:x.page,u:ed?`https://everyayah.com/data/${rv.slice(3)}/${p3(z)}${p3(a)}.mp3`:d[1].ayahs[k].audio})});
+    items.push({s:z,a,pg:x.page,u:isNF(rv)?'':ed?`https://everyayah.com/data/${rv.slice(3)}/${p3(z)}${p3(a)}.mp3`:d[1].ayahs[k].audio})});
   }
+  if(isNF(rv)){await nfLoad();items.forEach(o=>nfX(o))}
   const ao=+$('m3').value>=999,rep=ao?1:+$('m3').value,seq=[];
   items.forEach(it=>{for(let r=0;r<rep;r++)seq.push(it)});
   mem={seq,si:0,rng:+$('m4').value>=999?Infinity:+$('m4').value,round:1,gap:+$('m5').value,ao};
@@ -570,8 +988,11 @@ $('dl').onclick=async()=>{
   for(const a of ayahs)await aDel(a.u);
   await kvDel('dl:'+key);dl.delete(key);local=false;dlBtn();return;
  }
+ if(isNF($('rec').value)){alert('تحميل صوت أحمد النفيس من غير نت مش متاح حاليًا. اختار قارئ تاني للتحميل.');return}
  b.disabled=true;
- const rec=ayahs.slice(),list=ayahs.slice();let done=0,fail=false;
+  if(ayahs.w){try{await ayahs.w}catch(e){}}
+  if(ayahs.some(a=>!a.u)){b.disabled=false;alert('الصوت مش متاح دلوقتي. اتأكد من النت وجرّب تاني.');return}
+  const rec=ayahs.slice(),list=ayahs.slice();let done=0,fail=false;
  const work=async()=>{while(list.length&&!fail){const a=list.shift();try{
   if(!(await aGet(a.u))){const r=await fetch(a.u);if(!r.ok)throw 0;await aSet(a.u,await r.blob())}
   done++;b.textContent='بنحمّل '+ar(done)+'/'+ar(rec.length)}catch(e){fail=true}}};
@@ -587,7 +1008,8 @@ $('dl').onclick=async()=>{
 /* ---------- tafsir toggle, long-press menu, bookmarks ---------- */
 function tafBtn(){$('bt').textContent=tafOn?'إخفاء التفسير':'إظهار التفسير';$('bt').classList.toggle('on',tafOn)}
 let tfs=+(localStorage.getItem('tdb_tfs')||17)||17,tph=+(localStorage.getItem('tdb_th2')||0)||0;
-const tafName=()=>taEd==='ar.jalalayn'?'تفسير الجلالين':'التفسير الميسر';
+const TN={'ar.jalalayn':'تفسير الجلالين','en.sahih':'English · Sahih International','en.pickthall':'English · Pickthall','fr.hamidullah':'Français · Hamidullah','es.cortes':'Español · Cortes','de.aburida':'Deutsch · Abu Rida','tr.diyanet':'Türkçe · Diyanet','ur.jalandhry':'اردو · جالندھری','id.indonesian':'Indonesia','ru.kuliev':'Русский · Кулиев','bn.bengali':'বাংলা'};
+const tafName=()=>TN[taEd]||'التفسير الميسر';
 function tpLayout(){
  const bar=document.querySelector('.bar'),bh=bar&&bar.getClientRects().length?bar.offsetHeight:0;
  const mx=Math.max(120,innerHeight-bh-90),h=Math.max(110,Math.min(tph||Math.round(innerHeight*.28),mx));
@@ -627,9 +1049,10 @@ async function openTaf(){const x=ayahs[idx];if(!x)return;tafOn=true;tafBtn();sav
 function showMenu(el){
  const m=$('menu'),r=el.getBoundingClientRect(),x=ayahs[idx];
  m.querySelector('[data-m=b]').textContent=bms.some(b=>b.id===x.id)?'شيل العلامة':'علامة';
+ m.querySelector('[data-m=h]').textContent=W.mem[cur]?'شيل من المحفوظ':'حفظتها';
  m.hidden=false;
- m.style.top=Math.max(70,r.top-54)+'px';
- m.style.left=Math.min(Math.max(8,r.left+r.width/2-140),innerWidth-300)+'px';
+ m.style.top=Math.max(70,r.top-m.offsetHeight-8)+'px';
+ m.style.left=Math.min(Math.max(8,r.left+r.width/2-m.offsetWidth/2),innerWidth-m.offsetWidth-8)+'px';
 }
 $('menu').onclick=async e=>{
  const k=e.target.dataset.m;if(!k)return;$('menu').hidden=true;
@@ -639,6 +1062,9 @@ $('menu').onclick=async e=>{
  else if(k==='p'){if(mem)stopMem();playAt(idx)}
  else if(k==='c'){try{await navigator.clipboard.writeText(txt);toast('تم النسخ')}catch(_){toast('مقدرتش أنسخ')}}
  else if(k==='s'){try{if(navigator.share)await navigator.share({text:txt});else{await navigator.clipboard.writeText(txt);toast('تم النسخ للمشاركة')}}catch(_){}}
+ else if(k==='i')shareImg(x);
+ else if(k==='w')wordMean(x);
+ else if(k==='h')memToggle();
  else if(k==='b'){
   const i=bms.findIndex(b=>b.id===x.id);
   if(i>=0)bms.splice(i,1);else bms.push({id:x.id,s:x.s,a:x.a,p:cur});
@@ -647,7 +1073,7 @@ $('menu').onclick=async e=>{
 };
 $('reader').addEventListener('pointerdown',e=>{
  const a=e.target.closest('.w');if(!a)return;lpd=false;
- lp=setTimeout(()=>{lpd=true;idx=+a.dataset.i;mark(false);showMenu(a)},450);
+ lp=setTimeout(()=>{lpd=true;idx=+a.dataset.i;lpW=a.dataset.k;mark(false);showMenu(a)},450);
 });
 ['pointerup','pointercancel','pointerleave'].forEach(t=>$('reader').addEventListener(t,()=>clearTimeout(lp)));
 $('reader').addEventListener('scroll',()=>clearTimeout(lp),{passive:true});
@@ -655,6 +1081,10 @@ $('reader').addEventListener('contextmenu',e=>{if(e.target.closest('.w'))e.preve
 document.addEventListener('click',e=>{
  const x=e.target.closest('[data-x]');if(x)x.closest('.sheet').hidden=true;
  if(!e.target.closest('#menu')&&!lpd)$('menu').hidden=true;
+ /* الضغط برّا أي نافذة سفلية (كمّل من آخر صفحة، الورد، الإعدادات...) يقفلها */
+ if(!e.target.closest('.sheet,#menu,#toast,#cr,select,option')){
+  document.querySelectorAll('.sheet:not([hidden])').forEach(s=>{s.hidden=true});
+ }
 },true);
 $('reader').addEventListener('click',e=>{
  if(dragged){dragged=false;return}
@@ -694,7 +1124,7 @@ $('d2').onchange=()=>{const v=+$('d2').value;if(v){dClose();open(JP[v-1])}$('d2'
 $('d3').onkeydown=e=>{if(e.key==='Enter'&&$('d3').value){dClose();open(+$('d3').value);$('d3').value=''}};
 let dT=0;$('d4').oninput=()=>{clearTimeout(dT);dT=setTimeout(async()=>{
  const v=$('d4').value,q=norm(v).replace(/\s+/g,' ');if(q.length<2){$('dres').innerHTML='';return}
- let h=surahs.filter(z=>{const n=norm(z.name);return n.startsWith(q)||noAl(n).startsWith(noAl(q))}).map(z=>`<li><button data-sn="${z.number}"><span class="dn">${ar(z.number)}</span><span class="nm">${strip(z.name)}</span></button></li>`).join('');
+ let h=surahs.filter(z=>sMatch(z,v)).map(z=>`<li><button data-sn="${z.number}"><span class="dn">${ar(z.number)}</span><span class="nm">${strip(z.name)}</span></button></li>`).join('');
  if(q.length>=3)try{const ix=await qIndex(),m=[];for(const z of ix){for(const x of z)if(x.n.includes(q)){m.push(x);if(m.length>=40)break}if(m.length>=40)break}
   h+=m.map(x=>`<li><button data-r="${x.s}:${x.a}"><span class="dn">${ar(x.a)}</span><span><div class="sub">${strip(surahs[x.s-1].name)}</div><div style="font:400 18px/1.7 'Amiri Quran',serif">${x.t}</div></span></button></li>`).join('')}catch(e){h+='<li class="msg">البحث في الآيات محتاج نت أول مرة.</li>'}
  if($('d4').value===v)$('dres').innerHTML=h||'<li class="msg">مفيش نتيجة.</li>'},250)};
@@ -713,30 +1143,24 @@ $('s1').onchange=()=>{taEd=$('s1').value;for(const k in tafC)delete tafC[k];save
 $('s2').onchange=()=>{$('rec').value=$('s2').value;$('rec').onchange()};
 /* ---------- offline downloads manager ---------- */
 const SP=[1,2,50,77,106,128,151,177,187,208,221,235,249,255,262,267,282,293,305,312,322,332,342,350,359,367,377,385,396,404,411,415,418,428,434,440,446,453,458,467,477,483,489,496,499,502,507,511,515,518,520,523,526,528,531,534,537,542,545,549,551,553,554,556,558,560,562,564,566,568,570,572,574,575,577,578,580,582,583,585,586,587,587,589,590,591,591,592,593,594,595,595,596,596,597,597,598,598,599,599,600,600,601,601,601,602,602,602,603,603,603,604,604,604];
-async function cacheFont(n){if(await kvGet('font:'+n))return;const r=await fetch(`https://verses.quran.com/fonts/quran/hafs/v1/woff2/p${n}.woff2`);if(!r.ok)throw new Error('الخط '+r.status);kvSet('font:'+n,await r.arrayBuffer())}
 const pgS=new Set(),tfS=new Set();
 /* 1. audio */
 async function dlAudio(n){
  const rv=$('rec').value,key=n+'|'+rv;
+ if(isNF(rv))throw new Error('تحميل صوت أحمد النفيس مش متاح حاليًا');
  if(await kvGet('dl:'+key)){dl.add(key);return}
- const rec=cache[key]||await fetchPage(n,rv);
+ let rec=cache[key];if(rec&&rec.w){try{await rec.w}catch(e){}}if(!rec||rec.some(a=>!a.u))rec=await fetchPage(n,rv);
  if(rec.some(a=>!a.u))throw new Error('الصوت مش متاح لصفحة '+n);
  const q=rec.slice();
  const work=async()=>{while(q.length){const a=q.shift();if(!(await aGet(a.u))){const r=await fetch(a.u);if(!r.ok)throw new Error('الصوت '+r.status);await aSet(a.u,await r.blob())}}};
  await Promise.all([work(),work(),work()]);
  await kvSet('dl:'+key,rec);dl.add(key);
 }
-/* 2. pages: text + line layout + font */
-async function dlPages(n){
- if(!pgS.has(n)){const rec=(await fetchPage(n,'ed:x')).map(a=>({id:a.id,s:a.s,a:a.a,j:a.j,t:a.t,u:''}));await kvSet('pgt:'+n,rec);pgS.add(n)}
- const L=await getLines(n);
- if(L.every(l=>l.every(w=>w.c)))await cacheFont(n);
-}
 /* 3. tafsir */
 async function dlTafsir(n){await getTaf(n);tfS.add(n+'|'+taEd)}
 const G={
  a:{fn:dlAudio,name:'الصوت',cnt:()=>[...dl].filter(k=>k.endsWith('|'+$('rec').value)).length},
- p:{fn:dlPages,name:'الصفحات',cnt:()=>pgS.size},
+ 
  t:{fn:dlTafsir,name:'التفسير',cnt:()=>[...tfS].filter(k=>k.endsWith('|'+taEd)).length}
 };
 let gAbort=false,gBusy=false;
@@ -760,7 +1184,7 @@ async function gRun(kind){
  const[a,b,label]=gRange();gBusy=true;gAbort=false;gLock(true);
  try{window.Android&&Android.keepOn(true)}catch(e){}
  let done=0,fail=0,last='';const tot=b-a+1;
- if(kind==='p')try{await qIndex()}catch(e){}
+ 
  for(let n=a;n<=b&&!gAbort;n++){
   const m=`${g.name} · ${label}: صفحة ${ar(n)} (${ar(done+fail)}/${ar(tot)})${fail?' · فشل '+ar(fail):''}`;st.textContent=ar(done+fail)+'/'+ar(tot);$('gst').textContent=m;
   let ok=false;for(let t=0;t<3&&!ok&&!gAbort;t++){try{await g.fn(n);ok=true}catch(e){last=String(e&&e.message||e);await new Promise(r=>setTimeout(r,1000))}}
@@ -775,7 +1199,7 @@ async function gRun(kind){
 async function gDel(kind){
  if(gBusy||!confirm('تحذف تنزيلات "'+G[kind].name+'"؟'))return;
  if(kind==='a'){const rv=$('rec').value;for(const k of [...dl].filter(k=>k.endsWith('|'+rv))){const rec=await kvGet('dl:'+k);if(rec)for(const a of rec)await aDel(a.u);await kvDel('dl:'+k);dl.delete(k)}local=false;dlBtn()}
- else if(kind==='p'){for(const n of [...pgS]){await kvDel('pgt:'+n);await kvDel('ln2:'+n);await kvDel('font:'+n)}pgS.clear()}
+ 
  else{for(const k of [...tfS].filter(k=>k.endsWith('|'+taEd))){const n=k.split('|')[0];await kvDel(taEd==='ar.muyassar'?'taf:'+n:'taf:'+taEd+':'+n);tfS.delete(k);delete tafC[n]}}
  gSum();$('gst').textContent='اتحذفت.';
 }
@@ -833,22 +1257,147 @@ document.addEventListener('keydown',e=>{
  else if(e.key==='ArrowLeft')open(cur+1);else if(e.key==='ArrowRight')open(cur-1);
 });
 
+/* ===================== v2: الورد والختمة، الحفظ، صورة الآية، معنى الكلمة ===================== */
+let lpW='-1',wCur=null,shData='',v2b=false;
+const WK='tdb_wird',INT=[1,3,7,14,30,60];
+let W={on:true,goal:5,days:{},kh:[],khn:0,rem:{on:false,t:'20:00'},mem:{},mode:'auto'};
+try{const o=JSON.parse(localStorage.getItem(WK)||'{}');W=Object.assign(W,o);W.rem=Object.assign({on:false,t:'20:00'},o.rem||{});W.mem=W.mem||{};W.days=W.days||{};W.kh=W.kh||[]}catch(e){}
+const wSave=()=>{try{localStorage.setItem(WK,JSON.stringify(W))}catch(e){}try{encProg()}catch(e){}};
+const dkey=d=>{d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const todayN=()=>(W.days[dkey()]||[]).length;
+const esc=t=>String(t==null?'':t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function streak(){let n=0,d=new Date();if(todayN()<W.goal)d.setDate(d.getDate()-1);while(n<3650){const a=W.days[dkey(d)];if(a&&a.length>=W.goal){n++;d.setDate(d.getDate()-1)}else break}return n}
+/* الصفحة تتحسب مقروءة لو: فضلت عليها ٨ ثواني، أو سمعت نصها لآخر آية، أو دوست "✓ قريتها" */
+const WSEC=8000;let wT=0,lis=0,lisP=0;
+const wDone=n=>(W.days[dkey()]||[]).includes(n)&&W.kh.includes(n);
+function rdUp(){const b=$('rd');if(!b)return;b.hidden=!(W.on!==false&&W.mode==='btn');const on=!!cur&&wDone(cur);b.classList.toggle('on',on);b.textContent=on?'✓ اتحسبت':'✓ قريتها'}
+function wTrack(){clearTimeout(wT);const n=cur;if(W.mem[n])$('sub').textContent+=' · ✓ محفوظة';rdUp();if(W.on===false||W.mode==='btn'||wDone(n))return;wT=setTimeout(()=>{if(cur===n)wMark(n)},WSEC)}
+function wMark(n){if(W.on===false)return;const k=dkey(),d=W.days[k]||(W.days[k]=[]);let ch=false;
+ if(!d.includes(n)){d.push(n);ch=true;if(d.length===W.goal)toast('أتممت وردك النهارده ✓ بارك الله فيك')}
+ if(!W.kh.includes(n)){W.kh.push(n);ch=true;if(W.kh.length>=604){W.khn++;W.kh=[];toast('ما شاء الله، ختمت المصحف ✓')}}
+ if(ch){const ks=Object.keys(W.days).sort();while(ks.length>200)delete W.days[ks.shift()];wSave()}rdUp()}
+const lastP=()=>{try{return JSON.parse(localStorage.getItem('tdb')||'{}').p||0}catch(e){return 0}};
+function wRender(){
+ const t=todayN(),g=W.goal,pc=Math.floor(W.kh.length/604*100),dd=Math.ceil(Math.max(0,604-W.kh.length)/g);
+ $('wsw').setAttribute('aria-checked',W.on!==false?'true':'false');$('wBody').hidden=W.on===false;
+ $('wg').value=String(g);$('wmd').value=W.mode==='btn'?'btn':'auto';rdUp();
+ $('wbd').innerHTML=`<div class="wcd"><b>النهارده</b><div class="wbig">${ar(t)} من ${ar(g)} صفحة ${t>=g?'✓':''}</div><div class="pbw"><i style="width:${Math.min(100,t/g*100)}%"></i></div><div class="sub">${t>=g?'أتممت وردك. ما شاء الله!':'باقي '+ar(g-t)+' صفحة'}</div></div>
+<div class="wcd"><b>الختمة</b><div class="wbig">${ar(W.kh.length)} من ${ar(604)} · ${ar(pc)}٪</div><div class="pbw"><i style="width:${pc}%"></i></div><div class="sub">لو كمّلت بنفس الورد تختم بعد حوالي ${ar(dd)} يوم · ختمات سابقة: ${ar(W.khn)}</div></div>
+<div class="wcd"><b>المواظبة</b><div class="wbig">🔥 ${ar(streak())} يوم متتالي</div><div class="sub">${W.mode==='btn'?'الصفحة بتتحسب لما تدوس ✓ قريتها اللي في الشريط تحت.':'الصفحة بتتحسب لما تفضل عليها ٨ ثواني، أو تسمعها لآخرها.'}</div></div>`;
+ const nat=!!(window.AndroidMedia&&AndroidMedia.setReminder);
+ $('wrOn').checked=!!W.rem.on;$('wrT').value=W.rem.t;$('wrOn').disabled=$('wrT').disabled=!nat;$('wrt').hidden=!(nat&&window.AndroidMedia.testNotif);
+ encUi();$('wrN').textContent=nat?'التذكير بيوصلك كإشعار حتى لو التطبيق مقفول.':'التذكير شغّال في تطبيق الأندرويد بس.';
+}
+$('rd').onclick=()=>{if(!cur)return;if(wDone(cur)){toast('الصفحة دي محسوبة في وردك النهارده ✓');return}clearTimeout(wT);wMark(cur);if(todayN()!==W.goal)toast('اتحسبت صفحة '+ar(cur)+' في وردك ✓')};
+$('dhp').onclick=()=>{dClose();$('shHp').hidden=false;$('shHp').scrollTop=0};
+$('hp2').onclick=()=>{$('shS').hidden=true;$('shHp').hidden=false;$('shHp').scrollTop=0};
+$('dwd').onclick=()=>{dClose();wRender();$('shW').hidden=false};
+$('wsw').onclick=()=>{W.on=W.on===false;wSave();clearTimeout(wT);remSet();wRender();
+ if(W.on&&W.mode!=='btn'&&cur&&!wDone(cur)){const n=cur;wT=setTimeout(()=>{if(cur===n)wMark(n)},WSEC)}
+ toast(W.on?'تم تفعيل الورد اليومي':'تم إيقاف الورد اليومي')};
+$('wmd').onchange=()=>{W.mode=$('wmd').value==='btn'?'btn':'auto';wSave();clearTimeout(wT);
+ if(W.mode==='auto'&&cur&&!wDone(cur)){const n=cur;wT=setTimeout(()=>{if(cur===n)wMark(n)},WSEC)}
+ wRender();toast(W.mode==='btn'?'هيظهر زرار ✓ قريتها تحت. دوس عليه لما تخلّص الصفحة':'الورد هيتحسب تلقائي بالوقت')};
+$('wg').onchange=()=>{W.goal=+$('wg').value||5;wSave();wRender()};
+$('wco').onclick=()=>{$('shW').hidden=true;const p=lastP()||cur;p?open(p,{idx:saved.i||0}):goSurah(1)};
+let wrsT=0;
+$('wrs').onclick=()=>{if(!wrsT){$('wrs').textContent='اضغط تاني للتأكيد';wrsT=setTimeout(()=>{wrsT=0;$('wrs').textContent='إعادة ضبط الختمة'},4000);return}
+ clearTimeout(wrsT);wrsT=0;W.kh=[];wSave();wRender();$('wrs').textContent='إعادة ضبط الختمة';toast('اتصفّرت الختمة')};
+function encSet(){try{const b=window.AndroidMedia;if(b&&b.setEncourage)b.setEncourage(W.en!==false&&W.encOn!==false,+(W.encH||6))}catch(e){}}
+function encProg(){try{const b=window.AndroidMedia;if(b&&b.setProgress)b.setProgress(todayN(),W.goal,streak())}catch(e){}}
+function encUi(){const nat=!!(window.AndroidMedia&&AndroidMedia.setEncourage),on=W.encOn!==false;
+ $('enSw').setAttribute('aria-checked',on?'true':'false');$('enSw').disabled=$('enH').disabled=!nat;$('enH').value=String(W.encH||6);
+ $('enN').textContent=nat?(on?'مش هتوصلك رسائل من الساعة ١١ بالليل لـ ٦ الصبح.':'الإشعارات التشجيعية واقفة.'):'الإشعارات شغّالة في تطبيق الأندرويد بس.'}
+$('enSw').onclick=()=>{W.encOn=W.encOn===false;wSave();encSet();encUi();toast(W.encOn!==false?'تم تشغيل الإشعارات التشجيعية':'تم إيقاف الإشعارات التشجيعية');if(W.encOn!==false)notifFix()};
+$('enH').onchange=()=>{W.encH=+$('enH').value||6;wSave();encSet();encUi()};
+function remSet(){encSet();encProg();try{const b=window.AndroidMedia;if(b&&b.setReminder){const[h,m]=String(W.rem.t||'20:00').split(':').map(Number);b.setReminder(!!W.rem.on&&W.on!==false,h||0,m||0)}}catch(e){}}
+$('wrOn').onchange=()=>{W.rem.on=$('wrOn').checked;wSave();remSet();toast(W.rem.on?'تم تفعيل التذكير اليومي':'تم إيقاف التذكير');if(W.rem.on)notifFix()};
+function notifFix(cb){try{const b=window.AndroidMedia;if(!b||!b.notifOk)return;if(b.notifOk()){cb&&cb(true);return}
+ b.requestNotif&&b.requestNotif();setTimeout(()=>{if(b.notifOk()){cb&&cb(true)}else{toast('الإشعارات مقفولة للتطبيق، فعّلها من الصفحة اللي هتفتح');b.notifSettings();cb&&cb(false)}},1800)}catch(e){}}
+$('wrt').onclick=()=>{const b=window.AndroidMedia;if(!b||!b.testNotif)return;notifFix(ok=>{b.testNotif();if(ok!==false)toast('بعتنالك إشعار تجريبي. لو ما ظهرش، راجع إعدادات البطارية للتطبيق')})};
+
+$('wrT').onchange=()=>{W.rem.t=$('wrT').value||'20:00';wSave();remSet()};
+/* ---- متابعة الحفظ والمراجعة ---- */
+const dueL=()=>{const n=Date.now();return Object.keys(W.mem).map(Number).filter(p=>n>=W.mem[p].d+INT[Math.min(W.mem[p].lv,5)]*864e5).sort((a,b)=>a-b)};
+const pgName=n=>{const c=SP.filter(v=>v<=n).length;return strip((surahs[Math.max(0,c-1)]||{}).name||'')};
+const dhnUp=()=>{const n=dueL().length;$('dhn').textContent=n?'('+ar(n)+')':''};
+function memToggle(){const n=cur;if(!n)return;
+ if(W.mem[n]){delete W.mem[n];toast('اتشالت من المحفوظ')}else{W.mem[n]={d:Date.now(),lv:0};toast('اتسجّلت صفحة '+ar(n)+' محفوظة. هتفكّرك بمراجعتها بكرة بإذن الله')}
+ wSave();head();dhnUp()}
+function hRender(){
+ const all=Object.keys(W.mem).length,d=dueL();
+ let h=`<div class="wcd"><b>المحفوظ</b><div class="wbig">${ar(all)} صفحة</div><div class="sub">علّم الصفحة من الضغطة الطويلة على أي آية ثم "حفظتها". بترجعلك للمراجعة بعد ١ و٣ و٧ و١٤ و٣٠ و٦٠ يوم.</div></div>`;
+ h+=d.length?`<b style="color:var(--acc)">مستحقة للمراجعة (${ar(d.length)})</b>`+d.map(p=>`<div class="hvr"><span>صفحة ${ar(p)} · ${esc(pgName(p))}</span><div><button class="tb" data-ho="${p}">افتح</button><button class="tb on" data-hk="${p}">✓ راجعتها</button><button class="tb" data-hf="${p}">نسيت</button></div></div>`).join(''):`<div class="sub" style="padding:10px 0">${all?'مفيش مراجعة مستحقة النهارده. ما شاء الله.':'لسه ماسجّلتش صفحات محفوظة.'}</div>`;
+ $('hbd').innerHTML=h}
+$('dhv').onclick=()=>{dClose();hRender();$('shH').hidden=false};
+$('hbd').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.ho){$('shH').hidden=true;open(+d.ho)}
+ else if(d.hk||d.hf){const m=W.mem[+(d.hk||d.hf)];if(m){m.lv=d.hk?Math.min(m.lv+1,5):0;m.d=Date.now();wSave();hRender();dhnUp()}}};
+$('mt').addEventListener('click',dhnUp);
+/* ---- صورة الآية ---- */
+const ldImg=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src});
+async function shareImg(x){
+ try{await document.fonts.load('48px "Amiri Quran"',x.t)}catch(e){}
+ const WW=1080,HH=1350,c=document.createElement('canvas');c.width=WW;c.height=HH;const g=c.getContext('2d');
+ const bg=g.createLinearGradient(0,0,WW,HH);bg.addColorStop(0,'#14532d');bg.addColorStop(1,'#0a2e19');g.fillStyle=bg;g.fillRect(0,0,WW,HH);
+ g.strokeStyle='#d8b25a';g.lineWidth=6;g.strokeRect(36,36,WW-72,HH-72);g.lineWidth=2;g.strokeRect(54,54,WW-108,HH-108);
+ try{g.drawImage(await ldImg(LOGO),WW/2-70,90,140,140)}catch(e){}
+ const FF='"Amiri Quran","Amiri",serif',txt=x.t+' ﴿'+ar(x.a)+'﴾';
+ g.direction='rtl';g.textAlign='center';g.fillStyle='#fbf7ea';
+ const wrap=m=>{const o=[];let cu='';for(const w of txt.split(' ')){const tr=cu?cu+' '+w:w;if(cu&&g.measureText(tr).width>m){o.push(cu);cu=w}else cu=tr}if(cu)o.push(cu);return o};
+ const top=290,area=HH-250-top;let fs=72,L=[];
+ for(;fs>=28;fs-=2){g.font=fs+'px '+FF;L=wrap(WW-220);if(L.length*fs*1.9<=area)break}
+ const lh=fs*1.9;let y=top+(area-L.length*lh)/2+fs*1.25;
+ L.forEach(l=>{g.fillText(l,WW/2,y);y+=lh});
+ g.fillStyle='#d8b25a';g.fillRect(WW/2-120,HH-222,240,3);
+ g.direction=document.documentElement.lang==='en'?'ltr':'rtl';g.font='700 40px Cairo,'+FF;g.fillText(TR('سورة '+strip(surahs[x.s-1].name)+' · آية '+ar(x.a)),WW/2,HH-165);
+ g.fillStyle='#bcd3c2';g.font='400 30px Cairo,'+FF;g.fillText(TR('تدبّر · القرآن الكريم'),WW/2,HH-108);
+ shData=c.toDataURL('image/png');$('shim').src=shData;$('shd').hidden=!!(window.AndroidMedia&&AndroidMedia.shareImage);$('shI').hidden=false;
+}
+const dlImg=()=>{const a=document.createElement('a');a.href=shData;a.download='tadabbur-ayah.png';document.body.appendChild(a);a.click();a.remove()};
+$('shd').onclick=dlImg;
+$('shs').onclick=async()=>{
+ try{const b=window.AndroidMedia;if(b&&b.shareImage){b.shareImage(shData.split(',')[1]);return}
+  const bl=await (await fetch(shData)).blob(),f=new File([bl],'tadabbur-ayah.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}
+  dlImg()}catch(e){if(!e||e.name!=='AbortError')dlImg()}};
+/* ---- معنى الكلمة ---- */
+let wlg='en';try{wlg=localStorage.getItem('tdb_wl')||'en'}catch(e){}
+async function wordMean(x){
+ const k=+lpW;if(!(k>=0)){toast('اضغط ضغطة طويلة على الكلمة نفسها');return}
+ wCur={s:x.s,a:x.a,k};$('wlg').value=wlg;$('wmn').innerHTML='<div class="sub">بنجيب المعنى…</div>';$('wgr').innerHTML='';$('shK').hidden=false;wLoad()}
+async function wLoad(){
+ const{s,a}=wCur,key='wm:'+wlg+':'+s+':'+a;let ws=await kvGet(key);
+ if(!ws){try{const r=await getJ(`https://api.quran.com/api/v4/verses/by_key/${s}:${a}?words=true&language=${wlg}&word_translation_language=${wlg}&word_fields=text_uthmani`);
+   ws=r.verse.words.filter(w=>w.char_type_name==='word').map(w=>({t:w.text_uthmani||w.text||'',m:(w.translation&&w.translation.text)||'',r:(w.transliteration&&w.transliteration.text)||''}));
+   if(!ws.length)throw 0;kvSet(key,ws)}catch(e){$('wmn').innerHTML='<div class="sub">المعنى محتاج نت أول مرة لكل آية.</div>';return}}
+ if(!wCur||wCur.s!==s||wCur.a!==a)return;
+ const w=ws[wCur.k]||{t:'',m:'',r:''};
+ $('wmn').innerHTML=`<div class="a">${esc(w.t)}</div><div class="sub">${esc(w.r)}</div><div class="m">${esc(w.m)||'—'}</div>`;
+ $('wgr').innerHTML=ws.map((q,i)=>`<div data-wk="${i}" class="${i===wCur.k?'sel':''}"><b>${esc(q.t)}</b>${esc(q.m)}</div>`).join('');
+}
+$('wgr').onclick=e=>{const d=e.target.closest('[data-wk]');if(d&&wCur){wCur.k=+d.dataset.wk;wLoad()}};
+$('wlg').onchange=()=>{wlg=$('wlg').value;try{localStorage.setItem('tdb_wl',wlg)}catch(e){}if(wCur)wLoad()};
+function v2Boot(){remSet();dhnUp();if(v2b)return;v2b=true;setTimeout(()=>{const n=dueL().length;if(n)toast('عندك '+ar(n)+' صفحة للمراجعة. افتح ☰ ثم وردي وحفظي')},4000)}
+
 async function init(){
  document.querySelectorAll('img[src="logo.png"]').forEach(i=>i.src=LOGO);
  document.querySelectorAll('.top>img,.dh img,aside img').forEach(i=>i.src=LOGOS);
  $('rec').value=saved.rec||'ar.alafasy';if(!$('rec').value)$('rec').value='ar.alafasy';
  fs=saved.fs||30;tafOn=!!saved.taf;taEd=saved.te||'ar.muyassar';document.documentElement.style.setProperty('--fs',fs+'px');tafBtn();
  (await kvKeys()).filter(k=>String(k).startsWith('dl:')).forEach(k=>dl.add(k.slice(3)));
- try{surahs=(await getJ(API+'/surah')).data;kvSet('surahs',surahs)}catch(e){surahs=(await kvGet('surahs'))||[]}
+ surahs=(await kvGet('surahs'))||[];
+  if(!surahs.length){try{surahs=await bget(BP+'surahs.json')}catch(e){surahs=[]}}
+  if(!surahs.length){try{surahs=(await getJ(API+'/surah')).data;kvSet('surahs',surahs)}catch(e){surahs=[]}}
  if(!surahs.length){$('list').innerHTML='<li class="msg" style="margin:30px 10px">مش قادر أحمّل قائمة السور. اتأكد إن النت شغال وحدّث الصفحة.</li>';$('reader').innerHTML='';return}
  cum=[0];surahs.forEach(x=>cum.push(cum[cum.length-1]+x.numberOfAyahs));
  renderList();
- $('tt').innerHTML=THM;dInit();gInit();markTh();welcome();setTimeout(bgQuran,2500);
+ $('tt').innerHTML=THM;dInit();gInit();markTh();welcome();v2Boot();setTimeout(bgQuran,2500);
  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 }
 
 (()=>{let n=0,t=0,iv=0;
-const L=[['cr1','(شكرًا لكم لاستخدامكم تدبّر)'],['cr2','مطور البرنامج'],['cr3','عبدالبديع مراد عبدالعظيم']];
+const L=[['cr1',TR('(شكرًا لكم لاستخدامكم تدبّر)')],['cr2',TR('مطور البرنامج')],['cr3',TR('عبدالبديع مراد عبدالعظيم')]];
 const close=()=>{clearInterval(iv);$('cr').hidden=true};
 const open=()=>{clearInterval(iv);L.forEach(([i])=>$(i).textContent='');$('cr').hidden=false;
  let li=0,ci=0;iv=setInterval(()=>{if(li>=L.length){clearInterval(iv);return}
@@ -860,22 +1409,87 @@ $('cr').addEventListener('click',e=>{if(e.target===$('cr'))close()});
 })();
 
 /* lock-screen / notification controls + sleep timer */
+const LOGOB=(()=>{try{const a=atob(LOGO.split(',')[1]),u=new Uint8Array(a.length);for(let i=0;i<a.length;i++)u[i]=a.charCodeAt(i);return URL.createObjectURL(new Blob([u],{type:'image/png'}))}catch(e){return LOGO}})();
 function mediaInfo(){try{
  if(!('mediaSession' in navigator)||!ayahs[idx])return;const x=ayahs[idx];
- navigator.mediaSession.metadata=new MediaMetadata({title:'سورة '+strip(surahs[x.s-1].name)+' · آية '+ar(x.a),artist:$('rec').selectedOptions[0].text,album:'تدبّر',artwork:[{src:LOGO,sizes:'512x512',type:'image/png'}]});
+ navigator.mediaSession.metadata=new MediaMetadata({title:TR('سورة '+strip(surahs[x.s-1].name)),artist:$('rec').selectedOptions[0].text,album:'',artwork:[{src:LOGOB,sizes:'96x96',type:'image/png'},{src:LOGOB,sizes:'256x256',type:'image/png'},{src:LOGOB,sizes:'512x512',type:'image/png'}]});
 }catch(e){}}
 try{if('mediaSession' in navigator){const ms=navigator.mediaSession,pl=()=>mem?(mem.paused||(audio.paused&&!audio.ended)):audio.paused;
  ms.setActionHandler('play',()=>{if(pl())$('pp').click()});
  ms.setActionHandler('pause',()=>{if(!pl())$('pp').click()});
- ms.setActionHandler('nexttrack',()=>$('nx').click());
- ms.setActionHandler('previoustrack',()=>$('pv').click());
+ ms.setActionHandler('stop',()=>{if(!pl())$('pp').click()});
+ ['nexttrack','previoustrack','seekbackward','seekforward','seekto'].forEach(a=>{try{ms.setActionHandler(a,null)}catch(e){}});
 }}catch(e){}
+/* resume if the system paused us while the screen was off */
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;
+ if(audio.src&&audio.paused&&!audio.ended&&KA&&!KA.paused&&!(mem&&mem.paused))audio.play().then(()=>setPP(true)).catch(()=>{})});
+window.addEventListener('online',()=>{try{if(!surahs.length)init();else refill(ayahs)}catch(e){}});
 let sleepT=0;
-$('dsl').onchange=()=>{clearTimeout(sleepT);const m=+$('dsl').value;if(!m){toast('اتلغى مؤقّت النوم');return}
- toast('هيقف بعد '+ar(m)+' دقيقة');
- sleepT=setTimeout(()=>{if(mem)mem.paused=true;audio.pause();setPP(false);$('dsl').value='0';toast('انتهى مؤقّت النوم')},m*60000)};
+const lsG=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsS=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+function sleepFin(){clearTimeout(sleepT);sleepT=0;if(mem)mem.paused=true;audio.pause();setPP(false);$('dsl').value='0';lsS('sleepEnd',null);lsS('sleepDone','1');$('sl').hidden=false}
+$('sok').onclick=()=>{$('sl').hidden=true;lsS('sleepDone',null)};
+$('dsl').onchange=()=>{clearTimeout(sleepT);sleepT=0;lsS('sleepEnd',null);lsS('sleepDone',null);const m=+$('dsl').value;if(!m){toast('اتلغى مؤقّت النوم');return}
+ toast('هيقف بعد '+ar(m)+' دقيقة');lsS('sleepEnd',String(Date.now()+m*60000));
+ sleepT=setTimeout(sleepFin,m*60000)};
+function sleepCheck(){const e=+lsG('sleepEnd');if(e&&Date.now()>=e)sleepFin();else if(e&&!sleepT)lsS('sleepEnd',null);else if(lsG('sleepDone')==='1')$('sl').hidden=false}
+sleepCheck();document.addEventListener('visibilitychange',()=>{if(!document.hidden)sleepCheck()});
+/* اقتراح أو شكوى */
+(function(){
+ const box=$('fb').querySelector('.fbb');
+ const fbMsg=()=>'['+$('fbt').value+'] تطبيق تدبّر\n'+$('fbm').value.trim();
+ const fbGo=u=>{try{if(window.AndroidMedia)location.href=u;else window.open(u,'_blank')}catch(e){}};
+ const fbCopy=t=>{try{if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t).then(()=>true,()=>false)}catch(e){}
+  try{const x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();const ok=document.execCommand('copy');x.remove();return Promise.resolve(ok)}catch(e){return Promise.resolve(false)}};
+ const need=()=>{if(!$('fbm').value.trim()){toast('اكتب رسالتك الأول');$('fbm').focus();return false}return true};
+ $('fcp').hidden=true;$('fsd').hidden=!FB.key;$('fwa').hidden=!FB.wa;$('fem').hidden=!FB.email;$('ftg').hidden=!FB.tg;
+ if(!FB.key&&!FB.wa&&!FB.email&&!FB.tg)$('fbs').textContent='انسخ رسالتك وابعتها للمطوّر';
+ const openFb=()=>{box.classList.remove('done');$('menu').hidden=true;$('fb').hidden=false;setTimeout(()=>$('fbm').focus(),100)};
+ $('dfb').onclick=openFb;
+ const closeFb=()=>{$('fb').hidden=true;box.classList.remove('done')};
+ $('fcl').onclick=closeFb;$('fok').onclick=closeFb;
+ $('fb').onclick=e=>{if(e.target===$('fb'))closeFb()};
+ $('fcp').onclick=async()=>{if(!need())return;toast(await fbCopy(fbMsg())?'اتنسخت الرسالة':'ماقدرتش أنسخ، حدّد النص وانسخه')};
+ $('fwa').onclick=()=>{if(!need())return;fbGo('https://wa.me/'+FB.wa.replace(/\D/g,'')+'?text='+encodeURIComponent(fbMsg()));box.classList.add('done');$('fbm').value=''};
+ $('fem').onclick=()=>{if(!need())return;fbGo('mailto:'+FB.email+'?subject='+encodeURIComponent('تدبّر: '+$('fbt').value)+'&body='+encodeURIComponent($('fbm').value.trim()))};
+ $('ftg').onclick=async()=>{if(!need())return;await fbCopy(fbMsg());toast('اتنسخت الرسالة، الصقها في المحادثة');setTimeout(()=>fbGo('https://t.me/'+FB.tg.replace(/^@/,'')),700)};
+ /* إرسال مباشر: بيوصل على إيميل المطوّر، وعلامة الصح مابتظهرش غير لو السيرفر أكّد الاستلام */
+ $('fsd').onclick=async()=>{
+  if(!need())return;
+  if(!navigator.onLine){toast('محتاج نت عشان تبعت');return}
+  if(Date.now()-(+lsG('fbLast')||0)<20000){toast('استنى شوية وابعت تاني');return}
+  const b=$('fsd');b.disabled=true;b.textContent='بنبعت…';
+  try{
+   const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
+   const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},signal:c.signal,
+    body:JSON.stringify({access_key:FB.key,subject:'تدبّر: '+$('fbt').value,from_name:'تطبيق تدبّر',type:$('fbt').value,message:$('fbm').value.trim(),device:(navigator.userAgent.match(/Android[^;)]*/)||[''])[0]})});
+   clearTimeout(t);const j=await r.json();
+   if(r.ok&&j.success){lsS('fbLast',String(Date.now()));$('fbm').value='';box.classList.add('done')}else throw 0;
+  }catch(e){toast('الرسالة ماوصلتش. جرّب تاني'+(FB.wa?' أو ابعت واتساب':''))}
+  b.disabled=false;b.textContent='إرسال';
+ };
+})();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 init();
+
+/* قايمة اختيار مخصّصة بتناسق مع التطبيق (بدل قايمة أندرويد الرمادي) */
+(function(){
+ const ov=document.createElement('div');ov.id='csO';ov.hidden=true;
+ const pn=document.createElement('div');pn.id='csP';pn.setAttribute('role','listbox');ov.appendChild(pn);document.body.appendChild(ov);
+ const close=()=>{ov.hidden=true;pn.innerHTML=''};
+ ov.addEventListener('click',e=>{if(e.target===ov)close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)close()});
+ function open(sel){
+  pn.innerHTML='';let cur=null;
+  const add=o=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','option');b.textContent=o.textContent;b.disabled=o.disabled;
+   const on=o.index===sel.selectedIndex;b.setAttribute('aria-selected',on?'true':'false');if(on)cur=b;
+   b.onclick=()=>{close();if(sel.selectedIndex!==o.index){sel.selectedIndex=o.index;sel.dispatchEvent(new Event('input',{bubbles:true}));sel.dispatchEvent(new Event('change',{bubbles:true}))}};pn.appendChild(b)};
+  Array.from(sel.children).forEach(c=>{if(c.tagName==='OPTGROUP'){const g=document.createElement('div');g.className='gr';g.textContent=c.label;pn.appendChild(g);Array.from(c.children).forEach(add)}else add(c)});
+  ov.hidden=false;if(cur)try{cur.scrollIntoView({block:'center'})}catch(e){}
+ }
+ const pick=e=>e.target&&e.target.closest?e.target.closest('select'):null;
+ document.addEventListener('mousedown',e=>{const s=pick(e);if(s&&!s.disabled)e.preventDefault()},true);
+ document.addEventListener('click',e=>{const s=pick(e);if(!s||s.disabled)return;e.preventDefault();e.stopPropagation();open(s)},true);
+})();
 </script>
 </body>
 </html>
