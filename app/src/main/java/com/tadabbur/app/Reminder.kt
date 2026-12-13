@@ -87,6 +87,7 @@ class BootReceiver : BroadcastReceiver() {
         if (i?.action == Intent.ACTION_BOOT_COMPLETED || i?.action == Intent.ACTION_MY_PACKAGE_REPLACED) {
             Reminder.schedule(ctx)
             Encourage.schedule(ctx)
+            Salawat.schedule(ctx)
         }
     }
 }
@@ -203,5 +204,97 @@ class EncourageReceiver : BroadcastReceiver() {
             if (hr in 6..22) Encourage.show(ctx)
         }
         Encourage.schedule(ctx)
+    }
+}
+
+
+/** تذكير بالصلاة على النبي ﷺ: مستقل عن الورد اليومي، بيتوقف بين ١١ بالليل و٦ الصبح */
+object Salawat {
+    private const val CH = "salawat"
+    private const val PREFS = "rem"
+
+    private val AR = listOf(
+        "اللهم صلِّ وسلِّم وبارك على سيدنا محمد ﷺ",
+        "قال ﷺ: «من صلّى عليَّ صلاةً صلّى الله عليه بها عشرًا». صلِّ عليه الآن.",
+        "﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾",
+        "صلّى الله عليه وسلّم. ذكّر لسانك بالصلاة على الحبيب ﷺ.",
+        "اللهم صلِّ على محمد وعلى آل محمد كما صلّيت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد.",
+        "لحظة صلاة على النبي ﷺ، وبعدها افتح تدبّر وكمّل قراءتك."
+    )
+    private val EN = listOf(
+        "O Allah, send blessings and peace upon our Prophet Muhammad ﷺ",
+        "The Prophet ﷺ said: whoever sends one blessing upon me, Allah sends ten upon him. Send blessings on him now.",
+        "Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.",
+        "Peace and blessings be upon him ﷺ. Remind your tongue to send salawat.",
+        "A moment of salawat on the Prophet ﷺ, then open Tadabbur and continue reading."
+    )
+
+    private fun pi(ctx: Context): PendingIntent =
+        PendingIntent.getBroadcast(ctx, 81, Intent(ctx, SalawatReceiver::class.java),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+
+    fun set(ctx: Context, on: Boolean, hours: Int) {
+        ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
+            .putBoolean("sal", on).putInt("salh", hours.coerceIn(1, 24)).apply()
+        schedule(ctx)
+    }
+
+    fun schedule(ctx: Context) {
+        val sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val am = ctx.getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val p = pi(ctx)
+        am.cancel(p)
+        if (!sp.getBoolean("sal", false)) return
+        val h = sp.getInt("salh", 3)
+        val c = Calendar.getInstance().apply { add(Calendar.MINUTE, h * 60) }
+        val hr = c.get(Calendar.HOUR_OF_DAY)
+        if (hr >= 23 || hr < 6) {
+            if (hr >= 23) c.add(Calendar.DAY_OF_YEAR, 1)
+            c.set(Calendar.HOUR_OF_DAY, 7); c.set(Calendar.MINUTE, 0); c.set(Calendar.SECOND, 0)
+        }
+        try {
+            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, c.timeInMillis, p)
+            else am.set(AlarmManager.RTC_WAKEUP, c.timeInMillis, p)
+        } catch (e: Exception) { }
+    }
+
+    fun show(ctx: Context) {
+        val sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val en = sp.getBoolean("en", false)
+        val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        if (Build.VERSION.SDK_INT >= 26)
+            nm.createNotificationChannel(NotificationChannel(CH, if (en) "Salawat on the Prophet" else "الصلاة على النبي", NotificationManager.IMPORTANCE_DEFAULT))
+        val i = sp.getInt("sali", 0)
+        sp.edit().putInt("sali", i + 1).apply()
+        val list = if (en) EN else AR
+        val text = list[i % list.size]
+        val open = PendingIntent.getActivity(
+            ctx, 82, ctx.packageManager.getLaunchIntentForPackage(ctx.packageName) ?: Intent(),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+        )
+        val n: Notification = NotificationCompat.Builder(ctx, CH)
+            .setSmallIcon(R.drawable.ic_stat)
+            .setContentTitle(if (en) "Tadabbur" else "تدبّر")
+            .setContentText(text)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(text))
+            .setColor(0xFF14532D.toInt())
+            .setAutoCancel(true)
+            .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setContentIntent(open)
+            .build()
+        try { nm.notify(7, n) } catch (e: Exception) { }
+    }
+}
+
+class SalawatReceiver : BroadcastReceiver() {
+    override fun onReceive(ctx: Context, i: Intent?) {
+        val sp = ctx.getSharedPreferences("rem", Context.MODE_PRIVATE)
+        if (sp.getBoolean("sal", false)) {
+            val hr = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
+            if (hr in 6..22) Salawat.show(ctx)
+        }
+        Salawat.schedule(ctx)
     }
 }

@@ -525,12 +525,16 @@ html[lang=en] .ban b::before,html[lang=en] .ban b::after{margin-inline:6px}
  <div class="mf" style="margin-top:8px"><label>الوقت<input type="time" id="wrT" value="20:00" style="border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px;color:var(--ink)"></label></div>
  <div class="sub" id="wrN" style="margin-top:6px"></div>
  <button class="tb" id="wrt" style="margin-top:8px" hidden>جرّب الإشعار الآن</button>
+ <button class="tb" id="wrs" style="margin-top:14px">إعادة ضبط الختمة</button>
+ </div>
  <h3 style="margin-top:16px">إشعارات تشجيعية</h3>
  <div class="wsw"><span id="enl">رسائل بتشجّعك تدخل وتقرا</span><button type="button" class="sw" id="enSw" role="switch" aria-checked="false" aria-labelledby="enl"></button></div>
  <div class="mf" style="margin-top:8px"><label>كل قد إيه<select id="enH"><option value="2">كل ساعتين</option><option value="3">كل ٣ ساعات</option><option value="4">كل ٤ ساعات</option><option value="6">كل ٦ ساعات</option><option value="8">كل ٨ ساعات</option><option value="12">كل ١٢ ساعة</option><option value="24">مرة في اليوم</option></select></label></div>
  <div class="sub" id="enN" style="margin-top:6px"></div>
- <button class="tb" id="wrs" style="margin-top:14px">إعادة ضبط الختمة</button>
- </div>
+ <h3 style="margin-top:16px">الصلاة على النبي ﷺ</h3>
+ <div class="wsw"><span id="sll">تذكير بالصلاة على النبي ﷺ</span><button type="button" class="sw" id="slSw" role="switch" aria-checked="true" aria-labelledby="sll"></button></div>
+ <div class="mf" style="margin-top:8px"><label>كل قد إيه<select id="slH"><option value="1">كل ساعة</option><option value="2">كل ساعتين</option><option value="3">كل ٣ ساعات</option><option value="4">كل ٤ ساعات</option><option value="6">كل ٦ ساعات</option></select></label></div>
+ <div class="sub" id="slN" style="margin-top:6px"></div>
 </div>
 <div class="sheet" id="shH" hidden>
  <button class="tb x" data-x aria-label="إغلاق">✕</button>
@@ -853,7 +857,12 @@ function batAsk(force){try{const b=window.AndroidMedia;if(!b||!b.batteryOk||!b.b
 function nativeMedia(p){try{const b=window.AndroidMedia;if(!b||!b.update)return;if(p===undefined)p=nmP;else nmP=p;
  const x=ayahs[idx];if(!x)return;const t=TR('سورة '+strip(surahs[x.s-1].name)),a=$('rec').selectedOptions[0].text,k=t+'|'+a+'|'+p;
  if(k===nmK)return;nmK=k;b.update(t,a,!!p)}catch(e){}}
-window.nativeMediaCmd=c=>{try{const paused=mem?(mem.paused||(audio.paused&&!audio.ended)):audio.paused;
+window.nativeKick=()=>{try{if(!nmP||mem)return;nfTick();
+ if(audio.src&&audio.paused){if(audio.ended)audio.onended&&audio.onended();else audio.play().then(()=>setPP(true)).catch(()=>{aRetry()})}
+ else if(audio.src&&!audio.paused&&audio.readyState<3)aRetry()}catch(e){}};
+let bT=0;audio.addEventListener('timeupdate',()=>{const n=Date.now();if(n-bT>2000){bT=n;try{window.AndroidMedia&&AndroidMedia.beat&&AndroidMedia.beat()}catch(e){}}});
+audio.addEventListener('playing',()=>{try{window.AndroidMedia&&AndroidMedia.beat&&AndroidMedia.beat()}catch(e){}});
+window.nativeMediaCmd=c=>{if(c==='kick'){nativeKick();return}try{const paused=mem?(mem.paused||(audio.paused&&!audio.ended)):audio.paused;
  if(c==='toggle'||(c==='play'&&paused)||(c==='pause'&&!paused))$('pp').click()}catch(e){}};
 function setPP(on,soft){kaSet(on||soft);if(on||!soft)nativeMedia(!!on);try{if('mediaSession' in navigator&&(on||!soft))navigator.mediaSession.playbackState=on?'playing':'paused'}catch(e){}
  $('pp').innerHTML=on?'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>':'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';$('pp').setAttribute('aria-label',on?'إيقاف مؤقت':'شغّل')}
@@ -1286,7 +1295,7 @@ function wRender(){
 <div class="wcd"><b>المواظبة</b><div class="wbig">🔥 ${ar(streak())} يوم متتالي</div><div class="sub">${W.mode==='btn'?'الصفحة بتتحسب لما تدوس ✓ قريتها اللي في الشريط تحت.':'الصفحة بتتحسب لما تفضل عليها ٨ ثواني، أو تسمعها لآخرها.'}</div></div>`;
  const nat=!!(window.AndroidMedia&&AndroidMedia.setReminder);
  $('wrOn').checked=!!W.rem.on;$('wrT').value=W.rem.t;$('wrOn').disabled=$('wrT').disabled=!nat;$('wrt').hidden=!(nat&&window.AndroidMedia.testNotif);
- encUi();$('wrN').textContent=nat?'التذكير بيوصلك كإشعار حتى لو التطبيق مقفول.':'التذكير شغّال في تطبيق الأندرويد بس.';
+ encUi();slUi();$('wrN').textContent=nat?'التذكير بيوصلك كإشعار حتى لو التطبيق مقفول.':'التذكير شغّال في تطبيق الأندرويد بس.';
 }
 $('rd').onclick=()=>{if(!cur)return;if(wDone(cur)){toast('الصفحة دي محسوبة في وردك النهارده ✓');return}clearTimeout(wT);wMark(cur);if(todayN()!==W.goal)toast('اتحسبت صفحة '+ar(cur)+' في وردك ✓')};
 $('dhp').onclick=()=>{dClose();$('shHp').hidden=false;$('shHp').scrollTop=0};
@@ -1310,7 +1319,13 @@ function encUi(){const nat=!!(window.AndroidMedia&&AndroidMedia.setEncourage),on
  $('enN').textContent=nat?(on?'مش هتوصلك رسائل من الساعة ١١ بالليل لـ ٦ الصبح.':'الإشعارات التشجيعية واقفة.'):'الإشعارات شغّالة في تطبيق الأندرويد بس.'}
 $('enSw').onclick=()=>{W.encOn=W.encOn===false;wSave();encSet();encUi();toast(W.encOn!==false?'تم تشغيل الإشعارات التشجيعية':'تم إيقاف الإشعارات التشجيعية');if(W.encOn!==false)notifFix()};
 $('enH').onchange=()=>{W.encH=+$('enH').value||6;wSave();encSet();encUi()};
-function remSet(){encSet();encProg();try{const b=window.AndroidMedia;if(b&&b.setReminder){const[h,m]=String(W.rem.t||'20:00').split(':').map(Number);b.setReminder(!!W.rem.on&&W.on!==false,h||0,m||0)}}catch(e){}}
+function slSet(){try{const b=window.AndroidMedia;if(b&&b.setSalawat)b.setSalawat(W.slOn!==false,+(W.slH||3))}catch(e){}}
+function slUi(){const nat=!!(window.AndroidMedia&&AndroidMedia.setSalawat),on=W.slOn!==false;
+ $('slSw').setAttribute('aria-checked',on?'true':'false');$('slSw').disabled=$('slH').disabled=!nat;$('slH').value=String(W.slH||3);
+ $('slN').textContent=nat?(on?'شغّال حتى لو الورد اليومي موقوف. مش هتوصلك رسائل من ١١ بالليل لـ ٦ الصبح.':'تذكير الصلاة على النبي واقف.'):'الإشعارات شغّالة في تطبيق الأندرويد بس.'}
+$('slSw').onclick=()=>{W.slOn=W.slOn===false;wSave();slSet();slUi();toast(W.slOn!==false?'تم تشغيل تذكير الصلاة على النبي ﷺ':'تم إيقاف تذكير الصلاة على النبي ﷺ');if(W.slOn!==false)notifFix()};
+$('slH').onchange=()=>{W.slH=+$('slH').value||3;wSave();slSet();slUi()};
+function remSet(){slSet();encSet();encProg();try{const b=window.AndroidMedia;if(b&&b.setReminder){const[h,m]=String(W.rem.t||'20:00').split(':').map(Number);b.setReminder(!!W.rem.on&&W.on!==false,h||0,m||0)}}catch(e){}}
 $('wrOn').onchange=()=>{W.rem.on=$('wrOn').checked;wSave();remSet();toast(W.rem.on?'تم تفعيل التذكير اليومي':'تم إيقاف التذكير');if(W.rem.on)notifFix()};
 function notifFix(cb){try{const b=window.AndroidMedia;if(!b||!b.notifOk)return;if(b.notifOk()){cb&&cb(true);return}
  b.requestNotif&&b.requestNotif();setTimeout(()=>{if(b.notifOk()){cb&&cb(true)}else{toast('الإشعارات مقفولة للتطبيق، فعّلها من الصفحة اللي هتفتح');b.notifSettings();cb&&cb(false)}},1800)}catch(e){}}

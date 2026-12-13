@@ -83,6 +83,8 @@ class MainActivity : ComponentActivity() {
                     return true
                 }
             }
+            // خلّي عملية الـWebView بأعلى أولوية حتى لو التطبيق في الخلفية والشاشة مقفولة
+            if (Build.VERSION.SDK_INT >= 26) setRendererPriorityPolicy(WebView.RENDERER_PRIORITY_IMPORTANT, false)
             addJavascriptInterface(MediaBridge(this@MainActivity), "AndroidMedia")
         }
         setContentView(web)

@@ -62,6 +62,9 @@ class MediaBridge(private val ctx: Context) {
     @JavascriptInterface fun testNotif() { Reminder.show(ctx) }
     @JavascriptInterface fun setReminder(on: Boolean, h: Int, m: Int) { Reminder.set(ctx, on, h, m) }
     @JavascriptInterface fun setEncourage(on: Boolean, hours: Int) { Encourage.set(ctx, on, hours) }
+    @JavascriptInterface fun setSalawat(on: Boolean, hours: Int) { Salawat.set(ctx, on, hours) }
+    /** نبضة من الصفحة كل ما الصوت يشتغل فعلًا: لو وقفت والمفروض بيشتغل، الخدمة تنبّه الصفحة تكمّل */
+    @JavascriptInterface fun beat() { PlaybackService.instance?.beat() }
     @JavascriptInterface fun setProgress(today: Int, goal: Int, streak: Int) {
         ctx.getSharedPreferences("rem", Context.MODE_PRIVATE).edit()
             .putString("day", java.text.SimpleDateFormat("yyyyMMdd", java.util.Locale.US).format(java.util.Date()))
@@ -97,6 +100,21 @@ class PlaybackService : Service() {
     private var wake: PowerManager.WakeLock? = null
     private val hh = android.os.Handler(android.os.Looper.getMainLooper())
     private val relRun = Runnable { if (!playing) hold(false) }
+    @Volatile private var lastBeat = 0L
+    private var lastKick = 0L
+    fun beat() { lastBeat = System.currentTimeMillis() }
+    /** كلب حراسة: لو المفروض الصوت شغّال ومفيش نبضة من 15 ثانية، نبعت أمر "كمّل" للصفحة */
+    private val dog = object : Runnable {
+        override fun run() {
+            if (!playing) return
+            val now = System.currentTimeMillis()
+            if (now - lastBeat > 15000 && now - lastKick > 15000) {
+                lastKick = now
+                MediaHub.send?.invoke("kick")
+            }
+            hh.postDelayed(this, 5000)
+        }
+    }
     private var wifi: WifiManager.WifiLock? = null
 
     /** وقت التشغيل: امسك المعالج والواي فاي صاحيين عشان الصوت ما يقطعش والشاشة مقفولة */
@@ -143,7 +161,8 @@ class PlaybackService : Service() {
         title = t; artist = a; playing = p
         // ما نسيبش المعالج/الواي فاي في الفجوات القصيرة بين الآيات: نفك القفل بعد 20 ثانية لو لسه واقف
         hh.removeCallbacks(relRun)
-        if (p) hold(true) else hh.postDelayed(relRun, 20000)
+        hh.removeCallbacks(dog)
+        if (p) { hold(true); lastBeat = System.currentTimeMillis(); hh.postDelayed(dog, 5000) } else hh.postDelayed(relRun, 20000)
         session.setMetadata(MediaMetadataCompat.Builder()
             .putString(MediaMetadataCompat.METADATA_KEY_TITLE, t)
             .putString(MediaMetadataCompat.METADATA_KEY_ARTIST, a)
@@ -193,6 +212,7 @@ class PlaybackService : Service() {
     override fun onDestroy() {
         try { stopForeground(true) } catch (e: Exception) { }
         hh.removeCallbacks(relRun)
+        hh.removeCallbacks(dog)
         hold(false)
         session.release(); instance = null; super.onDestroy()
     }
